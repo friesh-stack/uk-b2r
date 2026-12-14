@@ -8,6 +8,7 @@
 <link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/">
 <link rel="alternate" hreflang="de" href="https://db2r.de/">
 <link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/">
+<link rel="alternate" hreflang="en-US" href="https://us-b2r.com/">
 <link rel="alternate" type="application/rss+xml" title="Lesezeichen" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lesezeichen">
@@ -184,10 +185,16 @@ dialog.bd::backdrop{background:#0b2420b3}
 </style>
 <section class="band best" id="bestseller">
   <div class="wrap">
-    <div class="head"><div><h2><span data-i18n="best_h">Die Top 20: Was gerade gelesen wird</span></h2><p class="muted"><span data-i18n="best_p">Die meistverkauften Hardcover in Deutschland – Romane und Sachbücher, nach Gattung sortierbar.</span></p></div><p class="muted small" id="bStand"></p></div>
+    <div class="head"><div><h2><span data-i18n="best_h">Die Top 20: Was gerade gelesen wird</span></h2><p class="muted"><span data-i18n="best_p" id="bestP">Die meistverkauften Hardcover in Deutschland – Romane und Sachbücher, nach Gattung sortierbar.</span></p></div><p class="muted small" id="bStand"></p></div>
     <div class="kats scroll" id="katBar" role="toolbar" aria-label="Gattung wählen"></div>
     <div id="bOut"></div>
-    <p class="note"><span data-i18n="best_note">Platzierungen aus den genannten Listen, wöchentlich aktualisiert. Für Comics und Manga gibt es noch keine verlässliche deutsche Wochenliste – hier zeigen wir bald Tipps unserer Leserinnen und Leser.</span> <a href="#mitmachen"><span data-i18n="best_link">Comic-Tipp einreichen</span></a></p>
+    <div class="eubox" id="euBox" hidden>
+      <h3><span data-i18n="eu_h">Europe reads – and writes</span></h3>
+      <p><span data-i18n="eu_p">Literature has deep European roots – from Homer, Dante and Cervantes to Tolstoy and Kafka – and many readers in America and Britain have family ties across Europe. This is what Germany is reading right now:</span></p>
+      <ol class="eulist" id="euList"></ol>
+      <p class="small"><a href="https://eu-b2r.com/"><span data-i18n="eu_more">Discover Europe’s literature on eu-b2r.com</span> ›</a></p>
+    </div>
+    <p class="note"><span data-i18n="best_note" id="bestNote">Platzierungen aus den genannten Listen, wöchentlich aktualisiert. Für Comics und Manga gibt es noch keine verlässliche deutsche Wochenliste – hier zeigen wir bald Tipps unserer Leserinnen und Leser.</span> <a href="#mitmachen"><span data-i18n="best_link">Comic-Tipp einreichen</span></a></p>
   </div>
 </section>
 
@@ -233,6 +240,7 @@ dialog.bd::backdrop{background:#0b2420b3}
 #map{height:min(70vh,560px);min-height:360px;background:#dfe8e3}
 .mbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .mchip{display:inline-flex;align-items:center;gap:8px}
+.eubox{margin:22px 0 6px;padding:16px 18px;border-radius:14px;background:var(--paper);border-left:4px solid var(--accent)}.eubox h3{margin:0 0 6px;font:700 20px "Playfair Display",Georgia,serif}.eulist{margin:8px 0;padding-left:22px;display:grid;gap:6px}.eulist span{color:var(--muted);font-size:14px}
 .cfbox{margin:14px 0 4px;background:var(--paper);border-radius:14px;padding:12px 16px}.cfbox summary{cursor:pointer;font-weight:600}
 .cfgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:12px}
 .cf{background:var(--bg);border-radius:12px;padding:12px 14px;border-left:4px solid #7a4a2a}.cf h4{margin:0 0 4px;font:600 16px Inter,sans-serif}.cf .meta{font-size:13px;color:var(--muted)}.cf p{margin:6px 0;font-size:14px}.cf .ac{display:flex;gap:12px;font-size:14px}.cf .ac button{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}
@@ -592,7 +600,7 @@ let I18N={},LANG="de";
 const LOC={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
 const LAND_OF={it:"IT",fr:"FR",es:"ES",da:"DK",sv:"SE",no:"NO"};
 /* Domains: eu-b2r.com = Europa (Oberseite), <land>b2r.<tld> = Länderseite, z. B. db2r.de */
-const LAENDER_SEITEN=[["db2r.de","DE"],["uk-b2r.com","GB"]];
+const LAENDER_SEITEN=[["db2r.de","DE"],["uk-b2r.com","GB"],["us-b2r.com","US"]];
 const SITE=(()=>{const h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);
   const TLD={de:["DE","de"],at:["AT","de"],ch:["CH","de"],it:["IT","it"],fr:["FR","fr"],es:["ES","es"],dk:["DK","da"],se:["SE","sv"],no:["NO","no"]};
   if(m&&TLD[m[2]])return{host:h,pre:m[1],tld:"."+m[2],land:TLD[m[2]][0],lang:TLD[m[2]][1]};
@@ -617,13 +625,14 @@ const store={get(k,d){try{const v=localStorage.getItem("lz_"+k);return v==null?d
 const fmt=d=>{const x=new Date(d);return isNaN(x)?"":x.toLocaleDateString(LOC[LANG]||"de-DE",{day:"numeric",month:"short"})};
 let NEWS=FALLBACK,land=store.get("land","alle"),region=store.get("region","ruegen"),shown=12;
 
+let UE={t:{}};const tx=s=>s&&UE.t&&UE.t[s]&&UE.t[s][LANG]||s;
 async function loadJson(f,fb){try{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw 0;return await r.json()}catch(e){return fb}}
 
 function card(m,showLand=true){
   return `<a class="card" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">
     <div class="meta">${showLand&&m.land?`<span class="tag">${esc(landName(m.land))}</span>`:""}<span>${esc(fmt(m.datum))}</span></div>
-    <h3>${esc(m.titel)}</h3>
-    ${m.anriss?`<div class="muted small">${esc(m.anriss)}</div>`:""}
+    <h3>${esc(tx(m.titel))}</h3>
+    ${m.anriss?`<div class="muted small">${esc(tx(m.anriss))}</div>`:""}
     <div class="src">${esc(m.quelle||t("d_src"))} ›</div></a>`;
 }
 function landBar(){
@@ -672,9 +681,9 @@ async function renderWerke(){
   const d=await loadJson("werke.json",{werke:[]});
   const w=d.werke||[];
   $("#werkGrid").innerHTML=w.length?w.map(x=>`<article class="werk">
-    <div class="meta"><span class="tag">${esc(x.art||"Werk")}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
-    <h3>${esc(x.titel)}</h3>${x.satz?`<blockquote>„${esc(x.satz)}“</blockquote>`:""}
-    <div class="muted small">${esc(x.text)}</div>
+    <div class="meta"><span class="tag">${esc(tx(x.art)||t("w_werk"))}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
+    <h3>${esc(tx(x.titel))}</h3>${x.satz?`<blockquote>„${esc(tx(x.satz))}“</blockquote>`:""}
+    <div class="muted small">${esc(tx(x.text))}</div>
     <div class="by">${esc(t("w_by"))} ${esc(x.autor)}${x.link?` · <a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(t("w_more"))}</a>`:""}</div></article>`).join(""):`<div class="empty">${t("w_none")}</div>`;
   $("#werkNote").textContent=d.beispiel?t("w_sample"):"";
 }
@@ -828,6 +837,7 @@ $("#teArt").addEventListener("click",e=>{const b=e.target.closest("[data-ta]");i
 $("#teList").addEventListener("click",e=>{const i=e.target.closest("[data-ics]");if(i){const ev=TERM.termine.find(x=>x.id===i.dataset.ics);if(ev)teIcs(ev);return}
   const m=e.target.closest("[data-tmap]");if(m){const ev=teUp().find(x=>x.id===m.dataset.tmap);if(!ev)return;$("#karte").scrollIntoView({behavior:"smooth"});initMap();setTimeout(()=>{if(!MAP)return;MAP.setView([ev.lat,ev.lon],12);mShow.term=true;mDraw()},400)}});
 loadJson("termine.json",TERM).then(d=>{TERM=d;renderTermine();mDraw()});
+loadJson("uebersetzung.json",UE).then(d=>{UE=d||{t:{}};renderAll()});
 loadJson("cafes.json",CAFE).then(d=>{CAFE=d;renderCafes();renderTermine();mDraw()});
 $("#cfList").addEventListener("click",e=>{const b=e.target.closest("[data-cfmap]");if(!b)return;const o=(CAFE.orte||[]).find(x=>x.id===b.dataset.cfmap);if(!o||o.lat==null)return;$("#karte").scrollIntoView({behavior:"smooth"});initMap();setTimeout(()=>{if(!MAP)return;MAP.setView([o.lat,o.lon],15);mShow.cafe=true;mDraw()},400)});
 
@@ -853,9 +863,9 @@ function shopRow(b,g){
 }
 async function openBook(i){
   const b=BUCH.buecher[i];if(!b)return;const dl=$("#bDlg"),g=b.gb||{};
-  $("#bdT").textContent=b.titel;$("#bdA").textContent=b.autor+(b.info?" · "+b.info:"");$("#bdR").textContent="#"+b.platz+" · "+t("l_"+b.liste);
+  $("#bdT").textContent=b.titel;$("#bdA").textContent=b.autor+(b.info?" · "+tx(b.info):"");$("#bdR").textContent="#"+b.platz+" · "+t("l_"+b.liste);
   $("#bdM").textContent=[g.verlag,g.jahr,g.seiten?t("bk_seiten",{n:g.seiten}):"",g.isbn?"ISBN "+g.isbn:""].filter(Boolean).join(" · ");
-  const k=b.kurz?(b.kurz[LANG]||b.kurz.de||""):"";$("#bdKl").textContent=k?t("bk_kurz"):"";$("#bdK").textContent=k;
+  const k=kurzTxt(b);$("#bdKl").textContent=k?t("bk_kurz"):"";$("#bdK").textContent=k;
   if(g.cover)$("#bdC").src=g.cover;else $("#bdC").removeAttribute("src");
   shopRow(b,g);
   $("#bdB").textContent="";$("#bdBl").textContent="";$("#bdActs").innerHTML="";$("#gbv").style.display="none";$("#gbv").innerHTML="";$("#bdN").textContent=g.id?"":t("bk_loading");
@@ -885,21 +895,29 @@ loadJson("autoren.json",{autoren:[]}).then(d=>{const a=d.autoren||[];$("#auList"
 
 /* Bestseller */
 const KATS=[["alle","k_alle"],["roman","k_roman"],["krimi","k_krimi"],["sachbuch","k_sach"],["fantasy","k_fant"],["comic","k_comic"],["kinder","k_kind"]];
-let kat=store.get("kat","alle"),BUCH={listen:{},buecher:[],_leer:true};
+let kat=store.get("kat","alle"),BUCH={listen:{},buecher:[],_leer:true},BUCH_DE=null;
+const BFILE=SITE.land==="GB"?"buecher_gb.json":SITE.land==="US"?"buecher_us.json":"buecher.json";
+const kurzTxt=b=>b&&b.kurz?(b.kurz[LANG]||b.kurz.en||b.kurz.de||""):"";
+function renderEU(){const box=$("#euBox");if(!(SITE.land==="GB"||SITE.land==="US")||!BUCH_DE||!(BUCH_DE.buecher||[]).length){box.hidden=true;return}
+  const top=(BUCH_DE.buecher||[]).filter(b=>b.liste==="belletristik").sort((a,b)=>a.platz-b.platz).slice(0,5);
+  $("#euList").innerHTML=top.map(b=>`<li><b>${esc(b.titel)}</b> – ${esc(b.autor)}${kurzTxt(b)?`<br><span>${esc(kurzTxt(b))}</span>`:""}</li>`).join("");box.hidden=false}
 function renderBest(){
+  $("#bestP").textContent=t(SITE.land==="GB"?"best_p_gb":SITE.land==="US"?"best_p_us":"best_p");
+  $("#bestNote").textContent=t(SITE.land==="GB"||SITE.land==="US"?"best_note_int":"best_note");
+  renderEU();
   if(!$("#katBar"))return;
   const b=BUCH.buecher||[];
   $("#katBar").innerHTML=KATS.map(([k,n])=>{const c=k==="alle"?b.length:b.filter(x=>x.kat===k).length;return `<button class="chip" data-k="${k}" aria-pressed="${k===kat}">${esc(t(n))}<small>${c}</small></button>`}).join("");
   const list=kat==="alle"?b:b.filter(x=>x.kat===kat);
   const groups=Object.entries(BUCH.listen||{}).map(([id,L])=>[id,L,list.filter(x=>x.liste===id)]).filter(g=>g[2].length);
-  $("#bOut").innerHTML=groups.length?groups.map(([id,L,xs])=>`<div class="bgroup"><div class="bhead"><h3>${esc(t("l_"+id))}</h3><a class="small muted" href="${esc(safeUrl(L.link))}" target="_blank" rel="noopener">${esc(t("b_src"))} ${esc(L.quelle)}</a></div><ol class="blist">${xs.map(x=>`<li class="bk"><button class="bkbtn" type="button" data-bi="${BUCH.buecher.indexOf(x)}"><div class="nr">${esc(x.platz)}</div><div><b>${esc(x.titel)}</b><span>${esc(x.autor)}</span>${x.info?`<span class="tag">${esc(x.info)}</span>`:""}</div><span class="pv">${esc(t("bk_prev"))} ›</span></button></li>`).join("")}</ol></div>`).join(""):`<div class="empty">${t("b_none")}</div>`;
+  $("#bOut").innerHTML=groups.length?groups.map(([id,L,xs])=>`<div class="bgroup"><div class="bhead"><h3>${esc(t("l_"+id))}</h3><a class="small muted" href="${esc(safeUrl(L.link))}" target="_blank" rel="noopener">${esc(t("b_src"))} ${esc(L.quelle)}</a></div><ol class="blist">${xs.map(x=>`<li class="bk"><button class="bkbtn" type="button" data-bi="${BUCH.buecher.indexOf(x)}"><div class="nr">${esc(x.platz)}</div><div><b>${esc(x.titel)}</b><span>${esc(x.autor)}</span>${x.info?`<span class="tag">${esc(tx(x.info))}</span>`:""}</div><span class="pv">${esc(t("bk_prev"))} ›</span></button></li>`).join("")}</ol></div>`).join(""):`<div class="empty">${t("b_none")}</div>`;
   const d=BUCH.stand?new Date(BUCH.stand+"T12:00:00"):null;
   $("#bStand").textContent=d&&!isNaN(d)?t("b_stand")+" "+d.toLocaleDateString(LOC[LANG]||"de-DE",{day:"numeric",month:"long",year:"numeric"}):"";
 }
 $("#katBar").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(!b)return;kat=b.dataset.k;store.set("kat",kat);renderBest()});
 Partner.load();
 document.querySelectorAll("[data-nl]").forEach(f=>Partner.newsletter(f,{lang:()=>LANG,t,mail:CFG.mail}));
-loadJson("buecher.json",BUCH).then(d=>{BUCH=d;if(!KATS.some(k=>k[0]===kat))kat="alle";renderBest()});
+loadJson(BFILE,null).then(async d=>{if(!d||!(d.buecher||[]).length)d=BFILE==="buecher.json"?BUCH:{listen:{},buecher:[]};if(BFILE!=="buecher.json")BUCH_DE=await loadJson("buecher.json",null);BUCH=d;if(!KATS.some(k=>k[0]===kat))kat="alle";renderBest()});
 }
 </script>
 </body>
