@@ -1,2 +1,2 @@
-# uk-b2r
-Gästeportal uk-b2r.com
+# literatur-news
+Literatur New aus allen Ländern
