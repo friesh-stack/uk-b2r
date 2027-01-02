@@ -38,8 +38,15 @@ GEGNER=["Gerade bei einem Roman mit zwei zentralen Figuren finde ich es besonder
 "Ein guter Antagonist ist nicht einfach nur der Bösewicht der Geschichte. Er sollte nachvollziehbare Motive, Wünsche, Ängste und vielleicht sogar gute Gründe für sein Handeln haben. Interessant wird es, wenn Protagonistin und Antagonist sich in manchen Eigenschaften ähnlicher sind, als ihnen lieb ist.",
 "!Daher: Lege für beide Romanfiguren einen Charakterbogen an und schau dann, wo Ähnlichkeiten sind.",
 "Vielleicht haben beide einmal ähnliche Ziele verfolgt, aber unterschiedliche Erfahrungen gemacht. Vielleicht kämpft der Antagonist sogar für etwas, das die Protagonistin ebenfalls für richtig hält – nur mit anderen Mitteln."]
+# KI-generierte, erfundene Figuren (von Hans Fries erstellt), liegen neben der Seite
+def paar(druck=False):
+    import base64
+    q=lambda n:"data:image/jpeg;base64,"+base64.b64encode(open(os.path.join(Z,n+".jpg"),"rb").read()).decode() if druck else n+".jpg"
+    k=lambda n,t,alt:f'<div><img src="{q(n)}" width="960" height="720" alt="{alt}"{"" if druck else " loading=lazy"}><b>{t}</b></div>'
+    return '<figure class="paar"><div class="pz">'+k("protagonistin","Protagonistin","Erfundene Romanfigur: Frau um die 40 im dunkelgrünen Wollmantel an einem regnerischen Hafen")+k("antagonist","Antagonist","Erfundene Romanfigur: Mann um die 50 im dunklen Mantel am selben Hafen")+'</div><figcaption>Was verbindet die beiden? Erfundene Figuren, Bilder KI-generiert</figcaption></figure>'
 P=lambda L:"\n".join(f'<p{" class=bsp" if s[0]=="!" else ""}>{fett(s.lstrip("!"))}</p>' for s in L)
 CSS=re.search(r"<style>(.*?)</style>",C.seite(),re.S)[1]+'''
+.paar{margin:22px 0}.pz{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pz img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px}.pz b{display:block;text-align:center;font:600 15px Inter,sans-serif;margin-top:6px}.paar figcaption{font:14px/1.45 Inter,sans-serif;color:var(--muted);margin-top:6px;text-align:center}
 .kopfz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.vor input{display:block;width:100%;min-height:46px;margin-top:6px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px Inter,sans-serif}.kopfz label{margin:0!important}.kopfz small,.hin{font:13.5px/1.45 Inter,sans-serif;color:var(--muted)}
 .vor details{border:1px solid var(--line);border-radius:14px;background:var(--bg);padding:0 14px;margin-top:10px}.vor summary{cursor:pointer;padding:13px 0;font:600 17px/1.3 Inter,sans-serif}.vor details[open]{padding-bottom:14px}.vor details ul{margin:0 0 6px;padding-left:20px;font:16px/1.5 Inter,sans-serif}.vor details li{margin:3px 0}.voll::after{content:" ✓";color:#2e8b57}
 .wahl{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.wahl button{flex:1 1 130px;min-height:48px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:inherit;font:600 15px Inter,sans-serif;cursor:pointer}.wahl [aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 3px #e9a42a44}
@@ -66,7 +73,9 @@ def seite():
 {P(INTRO)}
 <h2>Eine zusätzliche Übung für Protagonistin und Antagonist</h2>
 {foto("f_gegner")}
-{P(GEGNER)}
+{P(GEGNER[:3])}
+{paar()}
+{P(GEGNER[3:])}
 </article>
 <section class="vor" id="bogen"><div class="nd">{foto("f_bogen")}</div><h2>Der Charakterbogen</h2><p style="margin:0"><i>Eine Figur kennenlernen – von außen und von innen.</i></p><p class="klein nd" style="margin:6px 0 0">Lege zwei Figuren an und vergleiche sie. Deine Notizen bleiben auf diesem Gerät.</p>
 <div class="wahl"><button type="button" data-fig="1">Figur 1</button><button type="button" data-fig="2">Figur 2</button><button type="button" data-fig="v">⚖️ Vergleichen</button></div>
@@ -98,12 +107,12 @@ zeige("1")}})();
 '''
 def pdfhtml():
     import segno;q=segno.make(URL,error="m").svg_inline(scale=3,dark="#17423b",light=None,border=0)
-    st=re.search(r"<style>(.*?)</style>",C.pdfhtml(),re.S)[1]+'''.abs{break-inside:avoid;margin-top:12pt}.abs h3{margin:0 0 3pt;font-size:13.5pt;color:#17423b}.abs ul{columns:2;column-gap:16pt;font-size:11pt;line-height:1.35;margin:0}.abs li{break-inside:avoid}.l{display:block;height:19pt;border-bottom:.7pt solid #a9a99c}.hin{font-style:italic;font-size:10.5pt;color:#5b6360;margin:3pt 0 0}.kz{display:grid;grid-template-columns:1fr 1fr;gap:10pt 18pt;margin-top:8pt}.kz div{border-bottom:.7pt solid #a9a99c;padding-bottom:15pt}.kz small{display:block;color:#5b6360;font-size:9.5pt}.fr{break-inside:avoid;margin-top:9pt}.fr .l{height:16pt}.seite{break-before:page}.seite h2{margin-top:0}'''
+    st=re.search(r"<style>(.*?)</style>",C.pdfhtml(),re.S)[1]+'''.paar{margin:9pt 0}.pz{display:grid;grid-template-columns:1fr 1fr;gap:10pt}.pz b{display:block;text-align:center;font-size:11pt;margin-top:3pt}.paar figcaption{text-align:center}.abs{break-inside:avoid;margin-top:12pt}.abs h3{margin:0 0 3pt;font-size:13.5pt;color:#17423b}.abs ul{columns:2;column-gap:16pt;font-size:11pt;line-height:1.35;margin:0}.abs li{break-inside:avoid}.l{display:block;height:19pt;border-bottom:.7pt solid #a9a99c}.hin{font-style:italic;font-size:10.5pt;color:#5b6360;margin:3pt 0 0}.kz{display:grid;grid-template-columns:1fr 1fr;gap:10pt 18pt;margin-top:8pt}.kz div{border-bottom:.7pt solid #a9a99c;padding-bottom:15pt}.kz small{display:block;color:#5b6360;font-size:9.5pt}.fr{break-inside:avoid;margin-top:9pt}.fr .l{height:16pt}.seite{break-before:page}.seite h2{margin-top:0}'''
     l=lambda n:'<span class="l"></span>'*n
     bo="".join(f'<div class="abs"><h3>{i}. {e(n)}</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in Q)}</ul>{f"<p class=hin>{e(h)}</p>" if h else ""}{l(5)}</div>' for i,(n,Q,h) in enumerate(BOGEN,1))
     return f'''<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Figuren für einen Roman entwerfen – Claudia-Maria Schneider</title><style>{st}</style></head><body><div class="kopf"><div><p style="font:10pt 'Liberation Sans',sans-serif;color:#5b6360">Literarisches Trio · Schreibcoaching</p><h1 style="font-size:27pt">Figuren für einen Roman entwerfen</h1><p>Wie geht das?</p><p><b>Claudia-Maria Schneider</b>, Autorin und Schreibcoach</p></div><a class="qr" href="{URL}">{q}Scannen oder antippen und online ausfüllen</a></div>
 {pfoto("f_start",1500,430,"band")}{P(INTRO)}
-<h2>Eine zusätzliche Übung für Protagonistin und Antagonist</h2>{pfoto("f_gegner",1500,430,"band")}{P(GEGNER)}
+<h2>Eine zusätzliche Übung für Protagonistin und Antagonist</h2>{P(GEGNER[:3])}{paar(True)}{P(GEGNER[3:])}
 <section class="seite">{pfoto("f_bogen",1500,620,"band")}<h2>Der Charakterbogen</h2><p style="margin:0"><i>Eine Figur kennenlernen – von außen und von innen.</i> Für zwei Figuren druckst du die Seiten zweimal aus.</p><div class="kz">{"".join(f"<div><b>{e(n)}:</b>{f'<small>({e(h)})</small>' if h else ''}</div>" for n,h in KOPF)}</div>{bo}
 <div class="abs"><h3>9. Meine Romanfigur in einem Satz</h3>{l(2)}</div>{"".join(f'<div class="fr"><b>{e(n)}:</b>{l(2)}</div>' for n in SATZ[1:])}{pfoto("f_koffer",1500,480,"bild")}</section>
 <section class="seite">{pfoto("f_interview",1500,330,"band")}<h2>Interview mit meiner Romanfigur</h2><p style="margin:0"><i>Ein Gespräch jenseits der eigentlichen Romanhandlung.</i></p>{"".join(f'<div class="fr"><b>{i}.</b> {e(x)}{l(2)}</div>' for i,x in enumerate(FRAGEN,1))}<div class="fr"><b>Zum Schluss:</b> {e(RAT)}{l(3)}</div></section></body></html>'''

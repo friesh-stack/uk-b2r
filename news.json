@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-02T19:26:36.905835+00:00",
+ "aktualisiert": "2027-01-02T19:29:24.801396+00:00",
  "beispiel": false,
  "meldungen": [
   {
@@ -7,6 +7,15 @@
    "quelle": "Der Standard",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUM1MnBBcTh5WHR0TmxsVU1rbUxWSWVDUG5lZk45cTJwRjM4dTc2MUNlRmVSMy1xbXZrZ1lzSEsyd2M2QV9oUnNvUVVqSDkyYW5KcWhMdXNwaEI5cVlBOTUtT1hQTlU5b09PazRER0JaYmpZWXR1QjlnSnhIOVZuSVZB?oc=5",
    "datum": "2027-01-02T18:49:00+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Wolfgang Borcherts Versuche als Maler und Zeichner",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRUlJRDdOTDVXS3NXZVNvVzVaVE5vVUJ0WXBSQXRSR2pfc1BkTHozZE1YR3hNd3hvNGhhTEZSaVZ0WUNRcmdwc2hCNTh5eVNoTWJiZHdSZUlMSzBaMkVaQmU3UDJPdDBMS05Vck56QmlleTNJc01XVlpWbUVCWHdrNjBtX2Z6cXdTbWkzNTF2MWhKT3V5andRN2pQdGR5VEY3N3pwVThhOGdtQ2g0cmV5WERzNVVBb2hBMFphMGhrYzl1WWo0SkE?oc=5",
+   "datum": "2027-01-02T16:23:54+00:00",
    "land": "DE",
    "region": null,
    "international": false
@@ -66,28 +75,10 @@
    "international": false
   },
   {
-   "titel": "Lesezeichen (Literatur): Samstag, 02.01., 09:30, ORF eins",
-   "quelle": "tele.at",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tTUgzZ1FFekRTZ0dpUXZYN04tUzNGREZ3cVUzRHZXSmRtQzAtUlN1Y2pkSGVFWWxMOXdLdEZjbzVEZ0tQMXFCTHU1dTZoZzY2RlBuTG9lekZQaHhaNExYbVRnUFN1VlZiLXg3NQ?oc=5",
-   "datum": "2027-01-02T08:38:48+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Wolfgang Borcherts Versuche als Maler und Zeichner",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRUlJRDdOTDVXS3NXZVNvVzVaVE5vVUJ0WXBSQXRSR2pfc1BkTHozZE1YR3hNd3hvNGhhTEZSaVZ0WUNRcmdwc2hCNTh5eVNoTWJiZHdSZUlMSzBaMkVaQmU3UDJPdDBMS05Vck56QmlleTNJc01XVlpWbUVCWHdrNjBtX2Z6cXdTbWkzNTF2MWhKT3V5andRN2pQdGR5VEY3N3pwVThhOGdtQ2g0cmV5WERzNVVBb2hBMFphMGhrYzl1WWo0SkE?oc=5",
-   "datum": "2027-01-02T16:23:54+00:00",
-   "land": "CH",
-   "region": null,
-   "international": false
-  },
-  {
    "titel": "Addio a Carlo Maria Lomartire, giornalista, scrittore ed ex assessore alla Cultura di Legnano",
    "quelle": "LegnanoNews",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMlR0cUtvUk9JTzlaNjdSUVlBZGlxR3RhdWJwOEhIdU5yV1dEbXo3ZzJXX2prRVFsQURlWC1zcWNBRHVxeGlqQndudEZ5VU9fTEJkc0pzWG91WTZrVEktNmV4eTJOVkJuMzZfMTNCbnNXcXdCdWc2aFJEbUpYR3hic1pjTWZ5SEVrRENTeVIzbGx3ZnpwNFVRMFdZS3M2bVpEblhPRE80NDdudk5Cbk1mWDlKcUpNci1hSTZRaEF6NXBHbDcteVR6Rm1qdHg0NWVpb1B4a3RLc19Bdm5nYkk3VEo3bnh0OW1CRmtCZGU0b0pwV3JuNW9Z?oc=5",
-   "datum": "2027-01-02T19:11:32+00:00",
+   "datum": "2027-01-02T19:13:50+00:00",
    "land": "IT",
    "region": null,
    "international": false
@@ -480,6 +471,15 @@
    "international": false
   },
   {
+   "titel": "Steve Howey Exits High Potential Ahead of Season Three",
+   "quelle": "bsinews.id",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56QlZ3UVVROHlTVnctSjRTM2k0dkZPYndocU90czZ3WDhJMmYzNWxjdUhQbm5pSmFOYld1WEFGWE1MSl9qRWlEcEdlbl9ib3dadWVzT2hveFpJTWxDb1hpSEVTSlA?oc=5",
+   "datum": "2027-01-02T13:57:27+00:00",
+   "land": "GB",
+   "region": null,
+   "international": false
+  },
+  {
    "titel": "Monica Lewinsky Reclaims Her Story as New Novel Revisits Her Legacy",
    "quelle": "bsinews.id",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NSl9TTmN2VkpVbkQ2YlQxYkEtOGl0V2trVFpVUDROSjlia1F0aUZITmdlMW1EZEgyVXNVOU5seXMwZzE1T0w5VjZJNzYyR0Z3aTQxbDRxQzdsVTFoS2x3bDFkV2E2bVZlZlE?oc=5",
@@ -503,24 +503,6 @@
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeEJjMnJtaHFzOWpCa0E3bEJhLTRWSmgyUWpaUGhfVHptQVl4a3Z3aFNYdjU5Tm93ZXZ0MmtydGh6MXNwUlItQTJUeFZBMzJldGZOMlRvQ2ExMHJGNUl0dGFZaGdJQkxTNHFkU0R5aXpSLXV6a3ltN0JhaGI5blNlT2h4d1J1T3RvRHJ1MzZJcS1mdmM5akhxUnQ5MmlRM3Y1enBjQk1pNG5GekcyYkJhWHJnLW9uWURONlNkenBuNWYxdFQ1NU5kdGdORmYxU1ZabXNmMkhhcVQ1ZmVwS2JWVWNNdmtNa2VDNGJ5RUZrUjg1T3NxNllJVnhRRzg3UFZvUVE?oc=5",
    "datum": "2027-01-02T10:00:00+00:00",
    "land": "GB",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Ely bookshop to host bestselling authors and experts in new year events",
-   "quelle": "Ely Standard",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONXdTWFRXMl9DZlRRMWtUV2RKbk1YTV81dlZQckNoWTlxSmNNM1BPdkp2RmZPak02T1lrVGM4Y2w2RExPNnlyNFJKRi1rcFhJaU1tdjljVW4wTHBRc0Z2U1Q0a2NNTXZSTlo2T05sTGgwek1ub0VKN2k1UVNZYXZCLVktd1RRMVpLTURHcFZRckt4QQ?oc=5",
-   "datum": "2027-01-02T05:00:00+00:00",
-   "land": "GB",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Steve Howey Exits High Potential Ahead of Season Three",
-   "quelle": "bsinews.id",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56QlZ3UVVROHlTVnctSjRTM2k0dkZPYndocU90czZ3WDhJMmYzNWxjdUhQbm5pSmFOYld1WEFGWE1MSl9qRWlEcEdlbl9ib3dadWVzT2hveFpJTWxDb1hpSEVTSlA?oc=5",
-   "datum": "2027-01-02T13:57:27+00:00",
-   "land": "US",
    "region": null,
    "international": false
   },
@@ -680,8 +662,8 @@
   {
    "titel": "Chennai Book Fair 2027: 50th Edition to Run from January 7 to 19 at Nandanam",
    "quelle": "LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sYU9HdGFKdFE4Tlh3cS1zS0drSzcxajJrS05BUDlYTktXazBGWXJLZUlDTVNMekRBdHl0UW1KTThMZnlLeGhIazlIdHh2LWxzeTdoRkFmR2VfNFNIMnN5TFNtRW5uVjMwSWJncjhkUnNOWFF1TjRobElR?oc=5",
-   "datum": "2027-01-02T14:06:13+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vdnFNc0RZWDNxV3FDX0t2Nk1uNFhvMm43OWI4azVnbzVXMURKMW83UGVjcklPcnIyczdFaDMyM1lBbmc0UWhVazVYR29ibnl1YVlSVW9uVGhiM0d6TnFRTVk2N1Z5VVExYW55eXRMei1JWG5nMngxUnBR?oc=5",
+   "datum": "2027-01-02T14:05:23+00:00",
    "land": null,
    "region": null,
    "international": true
@@ -727,15 +709,6 @@
    "quelle": "The Booker Prizes",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTlkwLWdhb2M4UmRGendLNHVWNy1oUEtvdGF5UFZ5LTRiaVNHRjBYSkY1UlZGOFVLMU9DQmpuR1pDV0FtTFhoRWYycnF4cGpQTWJ1TFlaNXlYYldJOFQ0Uk5YUFAtWXJHeEhJYVN2QkNJbzhRbkFySDBYSnFVNFF4eExBSldmQkFMcDBGNkhIcldKQ0dnVEpwQmtHMlh0cHhOd211Ni1TRDlPZw?oc=5",
    "datum": "2027-01-01T10:00:00+00:00",
-   "land": null,
-   "region": null,
-   "international": true
-  },
-  {
-   "titel": "Eight women of colour redrawing the literary map",
-   "quelle": "Trinidad Guardian",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlQ3czdGeTV2YTBxY05GX3FRS2xWYkVFV291WmJhTEpHMnM1ZUEweXFVcUtmVVJlYncyVHFaWDFSeGFaVTZpVndwVUJwUVJhZlhBclg4ZzdMZndFVjNYb0h0R0h6Tlh6ZlJCclhpaFRiUlY5U3Y0ZURQUm95UU83NmI1Ui1yLWMtRmV3elR0b0JqWDB1SzMzS25nZlh4eGZnZy1GNUJBYzM?oc=5",
-   "datum": "2027-01-01T07:53:32+00:00",
    "land": null,
    "region": null,
    "international": true

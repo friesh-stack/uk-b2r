@@ -2,6 +2,36 @@
 "stand": "2027-01-02",
 "hinweis": "Automatische Übersetzungen (scripts/uebersetzen.py). Schlüssel = Originaltext.",
 "t": {
+"Zusammengehörigkeitsgefühle": {
+"de": "Zusammengehörigkeitsgefühle",
+"en": "Feelings of togetherness",
+"it": "Sentimenti di appartenenza",
+"fr": "Sentiments d'appartenance",
+"es": "Sentimientos de pertenencia",
+"da": "Fællesskabsfølelser",
+"sv": "Samhörighetskänslor",
+"no": "Samhørighetsfølelser"
+},
+"Wolfgang Borcherts Versuche als Maler und Zeichner": {
+"de": "Wolfgang Borcherts Versuche als Maler und Zeichner",
+"en": "Wolfgang Borchert's attempts as a painter and draughtsman",
+"it": "I tentativi di Wolfgang Borchert come pittore e disegnatore",
+"fr": "Les essais de Wolfgang Borchert comme peintre et dessinateur",
+"es": "Los intentos de Wolfgang Borchert como pintor y dibujante",
+"da": "Wolfgang Borcherts forsøg som maler og tegner",
+"sv": "Wolfgang Borcherts försök som målare och tecknare",
+"no": "Wolfgang Borcherts forsøk som maler og tegner"
+},
+"Jürgen von der Lippe auf Tour 2027/2028: Termine und Städte: Hier sind Live-Auftritte geplant": {
+"de": "Jürgen von der Lippe auf Tour 2027/2028: Termine und Städte: Hier sind Live-Auftritte geplant",
+"en": "Jürgen von der Lippe on tour 2027/2028: dates and cities: here are the planned live performances",
+"it": "Jürgen von der Lippe in tour 2027/2028: date e città: ecco dove sono previsti i concerti e gli spettacoli dal vivo",
+"fr": "Jürgen von der Lippe en tournée 2027/2028 : dates et villes : voici où des spectacles sont prévus",
+"es": "Jürgen von der Lippe de gira 2027/2028: fechas y ciudades: aquí están previstas sus actuaciones en directo",
+"da": "Jürgen von der Lippe på turné 2027/2028: datoer og byer: Her er der planlagt live-optrædener",
+"sv": "Jürgen von der Lippe på turné 2027/2028: datum och städer: Här planeras liveframträdanden",
+"no": "Jürgen von der Lippe på turné 2027/2028: datoer og byer: Her er det planlagt liveopptredener"
+},
 "Berlin, Tel Aviv und der Druck aktueller politischer Umstände": {
 "de": "Berlin, Tel Aviv und der Druck aktueller politischer Umstände",
 "en": "Berlin, Tel Aviv and the pressure of current political circumstances",
@@ -52,15 +82,75 @@
 "sv": "Kulturstall Netzen: Uppläsning och vernissage i januari",
 "no": "Kulturstall Netzen: Opplesning og vernissasje i januar"
 },
-"Lesezeichen (Literatur): Samstag, 02.01., 09:30, ORF eins": {
-"de": "Lesezeichen (Literatur): Samstag, 02.01., 09:30, ORF eins",
-"en": "Lesezeichen (Literature): Saturday, 2 January, 09:30, ORF eins",
-"it": "Lesezeichen (letteratura): sabato, 02.01., 09:30, ORF eins",
-"fr": "Lesezeichen (littérature) : samedi 02.01., 09h30, ORF eins",
-"es": "Lesezeichen (literatura): sábado, 02.01., 09:30, ORF eins",
-"da": "Lesezeichen (litteratur): lørdag, 02.01., 09:30, ORF eins",
-"sv": "Lesezeichen (litteratur): lördag, 02.01., 09:30, ORF eins",
-"no": "Lesezeichen (litteratur): lørdag, 02.01., 09:30, ORF eins"
+"Addio a Carlo Maria Lomartire, giornalista, scrittore ed ex assessore alla Cultura di Legnano": {
+"de": "Abschied von Carlo Maria Lomartire, Journalist, Schriftsteller und ehemaliger Kulturdezernent von Legnano",
+"en": "Farewell to Carlo Maria Lomartire, journalist, writer and former Culture councillor of Legnano",
+"it": "Addio a Carlo Maria Lomartire, giornalista, scrittore ed ex assessore alla Cultura di Legnano",
+"fr": "Adieu à Carlo Maria Lomartire, journaliste, écrivain et ancien adjoint à la Culture de Legnano",
+"es": "Adiós a Carlo Maria Lomartire, periodista, escritor y exconcejal de Cultura de Legnano",
+"da": "Farvel til Carlo Maria Lomartire, journalist, forfatter og tidligere kulturrådmand i Legnano",
+"sv": "Farväl till Carlo Maria Lomartire, journalist, författare och tidigare kulturkommunalråd i Legnano",
+"no": "Farvel til Carlo Maria Lomartire, journalist, forfatter og tidligere kulturrådmann i Legnano"
+},
+"E’ morto Carlo Maria Lomartire, il giornalista e scrittore aveva 83 anni": {
+"de": "Carlo Maria Lomartire ist tot: Der Journalist und Schriftsteller wurde 83 Jahre alt",
+"en": "Carlo Maria Lomartire has died: the journalist and writer was 83",
+"it": "E’ morto Carlo Maria Lomartire, il giornalista e scrittore aveva 83 anni",
+"fr": "Carlo Maria Lomartire est mort : le journaliste et écrivain avait 83 ans",
+"es": "Ha muerto Carlo Maria Lomartire: el periodista y escritor tenía 83 años",
+"da": "Carlo Maria Lomartire er død: Journalisten og forfatteren blev 83 år",
+"sv": "Carlo Maria Lomartire är död: journalisten och författaren blev 83 år",
+"no": "Carlo Maria Lomartire er død: Journalisten og forfatteren ble 83 år"
+},
+"È morto Carlo Maria Lomartire, il giornalista e scrittore legato a Gavirate attraverso la moglie Luisa Confalonieri": {
+"de": "Carlo Maria Lomartire ist tot: der Journalist und Schriftsteller, über seine Frau Luisa Confalonieri mit Gavirate verbunden",
+"en": "Carlo Maria Lomartire has died: the journalist and writer was linked to Gavirate through his wife Luisa Confalonieri",
+"it": "È morto Carlo Maria Lomartire, il giornalista e scrittore legato a Gavirate attraverso la moglie Luisa Confalonieri",
+"fr": "Carlo Maria Lomartire est mort : le journaliste et écrivain était lié à Gavirate par son épouse Luisa Confalonieri",
+"es": "Ha muerto Carlo Maria Lomartire: el periodista y escritor vinculado a Gavirate a través de su esposa Luisa Confalonieri",
+"da": "Carlo Maria Lomartire er død: journalisten og forfatteren, der var knyttet til Gavirate gennem sin hustru Luisa Confalonieri",
+"sv": "Carlo Maria Lomartire är död: journalisten och författaren som genom sin hustru Luisa Confalonieri hade band till Gavirate",
+"no": "Carlo Maria Lomartire er død: journalisten og forfatteren som var knyttet til Gavirate gjennom sin kone Luisa Confalonieri"
+},
+"Muore a 88 anni Stewart Brand | lo scrittore che ispirò Steve Jobs": {
+"de": "Stewart Brand stirbt mit 88 Jahren | der Schriftsteller, der Steve Jobs inspirierte",
+"en": "Stewart Brand dies aged 88 | the writer who inspired Steve Jobs",
+"it": "Muore a 88 anni Stewart Brand | lo scrittore che ispirò Steve Jobs",
+"fr": "Stewart Brand meurt à 88 ans | l'écrivain qui a inspiré Steve Jobs",
+"es": "Muere a los 88 años Stewart Brand | el escritor que inspiró a Steve Jobs",
+"da": "Stewart Brand dør, 88 år gammel | forfatteren, der inspirerede Steve Jobs",
+"sv": "Stewart Brand dör, 88 år gammal | författaren som inspirerade Steve Jobs",
+"no": "Stewart Brand dør, 88 år gammel | forfatteren som inspirerte Steve Jobs"
+},
+"È morto Stewart Brand a 88 anni: ispirò Steve Jobs": {
+"de": "Stewart Brand ist mit 88 Jahren gestorben: Er inspirierte Steve Jobs",
+"en": "Stewart Brand has died aged 88: he inspired Steve Jobs",
+"it": "È morto Stewart Brand a 88 anni: ispirò Steve Jobs",
+"fr": "Stewart Brand est mort à 88 ans : il avait inspiré Steve Jobs",
+"es": "Ha muerto Stewart Brand a los 88 años: inspiró a Steve Jobs",
+"da": "Stewart Brand er død, 88 år gammel: Han inspirerede Steve Jobs",
+"sv": "Stewart Brand är död, 88 år gammal: han inspirerade Steve Jobs",
+"no": "Stewart Brand er død, 88 år gammel: Han inspirerte Steve Jobs"
+},
+"Gioia Tauro, all’Epifania la letteratura si fa incontro: a Palazzo Baldari la presentazione de “La mercante di via del Brasco” di Rosanna Pontoriero": {
+"de": "Gioia Tauro: Am Dreikönigstag wird die Literatur zur Begegnung – im Palazzo Baldari wird „La mercante di via del Brasco“ von Rosanna Pontoriero vorgestellt",
+"en": "Gioia Tauro: on Epiphany, literature becomes a meeting place – at Palazzo Baldari, the presentation of “La mercante di via del Brasco” by Rosanna Pontoriero",
+"it": "Gioia Tauro, all’Epifania la letteratura si fa incontro: a Palazzo Baldari la presentazione de “La mercante di via del Brasco” di Rosanna Pontoriero",
+"fr": "Gioia Tauro : à l’Épiphanie, la littérature devient rencontre – au Palazzo Baldari, présentation de « La mercante di via del Brasco » de Rosanna Pontoriero",
+"es": "Gioia Tauro: en la Epifanía, la literatura se convierte en encuentro – en el Palazzo Baldari, presentación de «La mercante di via del Brasco» de Rosanna Pontoriero",
+"da": "Gioia Tauro: Til hellig tre konger bliver litteraturen til et møde – på Palazzo Baldari præsenteres “La mercante di via del Brasco” af Rosanna Pontoriero",
+"sv": "Gioia Tauro: På trettondedagen blir litteraturen ett möte – på Palazzo Baldari presenteras “La mercante di via del Brasco” av Rosanna Pontoriero",
+"no": "Gioia Tauro: På helligtrekongersdag blir litteraturen et møte – på Palazzo Baldari presenteres «La mercante di via del Brasco» av Rosanna Pontoriero"
+},
+"È morto Carlo Maria Lomartire, giornalista e scrittore": {
+"de": "Carlo Maria Lomartire, Journalist und Schriftsteller, ist tot",
+"en": "Carlo Maria Lomartire, journalist and writer, has died",
+"it": "È morto Carlo Maria Lomartire, giornalista e scrittore",
+"fr": "Décès de Carlo Maria Lomartire, journaliste et écrivain",
+"es": "Muere Carlo Maria Lomartire, periodista y escritor",
+"da": "Carlo Maria Lomartire, journalist og forfatter, er død",
+"sv": "Carlo Maria Lomartire, journalist och författare, är död",
+"no": "Carlo Maria Lomartire, journalist og forfatter, er død"
 },
 "Escursioni, documentari, letteratura e birdwatching: i primi appuntamenti del 2027 al Parco della Maremma": {
 "de": "Wanderungen, Dokumentarfilme, Literatur und Birdwatching: die ersten Veranstaltungen des Jahres 2027 im Parco della Maremma",
@@ -72,6 +162,16 @@
 "sv": "Vandringar, dokumentärfilmer, litteratur och fågelskådning: de första evenemangen 2027 i Parco della Maremma",
 "no": "Turer, dokumentarfilmer, litteratur og fuglekikking: de første arrangementene i 2027 i Parco della Maremma"
 },
+"Morre | Nécrologie. Décès de Jean Tournier, écrivain et professeur de linguistique anglaise": {
+"de": "Morre | Nachruf. Jean Tournier, Schriftsteller und Professor für englische Sprachwissenschaft, ist gestorben",
+"en": "Morre | Obituary. Death of Jean Tournier, writer and professor of English linguistics",
+"it": "Morre | Necrologio. Morto Jean Tournier, scrittore e professore di linguistica inglese",
+"fr": "Morre | Nécrologie. Décès de Jean Tournier, écrivain et professeur de linguistique anglaise",
+"es": "Morre | Necrológica. Fallece Jean Tournier, escritor y profesor de lingüística inglesa",
+"da": "Morre | Nekrolog. Jean Tournier, forfatter og professor i engelsk lingvistik, er død",
+"sv": "Morre | Nekrolog. Jean Tournier, författare och professor i engelsk lingvistik, är död",
+"no": "Morre | Nekrolog. Jean Tournier, forfatter og professor i engelsk lingvistikk, er død"
+},
 "Vitalis Danon (1897-1969) : un écrivain au cœur de l’œuvre éducative de l’Alliance Israélite Universelle en Tunisie par Juan Manuel Sánchez-Diosdado": {
 "de": "Vitalis Danon (1897–1969): ein Schriftsteller im Zentrum des Bildungswerks der Alliance Israélite Universelle in Tunesien von Juan Manuel Sánchez-Diosdado",
 "en": "Vitalis Danon (1897-1969): a writer at the heart of the educational work of the Alliance Israélite Universelle in Tunisia by Juan Manuel Sánchez-Diosdado",
@@ -81,6 +181,16 @@
 "da": "Vitalis Danon (1897-1969): en forfatter i centrum af Alliance Israélite Universelles uddannelsesarbejde i Tunesien af Juan Manuel Sánchez-Diosdado",
 "sv": "Vitalis Danon (1897–1969): en författare i centrum av Alliance Israélite Universelles utbildningsarbete i Tunisien av Juan Manuel Sánchez-Diosdado",
 "no": "Vitalis Danon (1897–1969): en forfatter i hjertet av Alliance Israélite Universelles utdanningsarbeid i Tunisia av Juan Manuel Sánchez-Diosdado"
+},
+"Marceau Miller, l’écrivain qui invente le lecteur dont il a besoin": {
+"de": "Marceau Miller, der Schriftsteller, der sich den Leser erfindet, den er braucht",
+"en": "Marceau Miller, the writer who invents the reader he needs",
+"it": "Marceau Miller, lo scrittore che inventa il lettore di cui ha bisogno",
+"fr": "Marceau Miller, l’écrivain qui invente le lecteur dont il a besoin",
+"es": "Marceau Miller, el escritor que inventa al lector que necesita",
+"da": "Marceau Miller, forfatteren der opfinder den læser, han har brug for",
+"sv": "Marceau Miller, författaren som uppfinner den läsare han behöver",
+"no": "Marceau Miller, forfatteren som finner opp leseren han trenger"
 },
 "Eugénie Bastié et Louis-Henri de La Rochefoucauld : « On peut saisir l’âme politique de la France par la littérature »": {
 "de": "Eugénie Bastié und Louis-Henri de La Rochefoucauld: „Die politische Seele Frankreichs lässt sich durch die Literatur erfassen“",
@@ -131,6 +241,86 @@
 "da": "»Jeg er henrykt over, at det bliver i Frankrig«: manuskriptet til romanen uden »e« solgt til BnF",
 "sv": "”Jag är glad att det stannar i Frankrike”: manuskriptet till romanen utan ”e” såldes till BnF",
 "no": "«Jeg er strålende fornøyd med at det blir i Frankrike»: manuskriptet til romanen uten «e» solgt til BnF"
+},
+"Miguel Ángel, el escritor que defiende el 'buen uso' de la IA en la creación literaria: \"Es lógico que dé miedo\"": {
+"de": "Miguel Ángel, der Schriftsteller, der den „guten Umgang“ mit KI im literarischen Schaffen verteidigt: „Es ist logisch, dass sie Angst macht“",
+"en": "Miguel Ángel, the writer who defends the 'good use' of AI in literary creation: \"It makes sense that it's frightening\"",
+"it": "Miguel Ángel, lo scrittore che difende il «buon uso» dell’IA nella creazione letteraria: «È logico che faccia paura»",
+"fr": "Miguel Ángel, l’écrivain qui défend le « bon usage » de l’IA dans la création littéraire : « Il est logique qu’elle fasse peur »",
+"es": "Miguel Ángel, el escritor que defiende el 'buen uso' de la IA en la creación literaria: \"Es lógico que dé miedo\"",
+"da": "Miguel Ángel, forfatteren der forsvarer en “god brug” af AI i litterær skabelse: “Det er logisk, at det er skræmmende”",
+"sv": "Miguel Ángel, författaren som försvarar ett ”bra bruk” av AI i det litterära skapandet: ”Det är logiskt att det väcker rädsla”",
+"no": "Miguel Ángel, forfatteren som forsvarer «god bruk» av KI i litterær skaping: «Det er logisk at det skremmer»"
+},
+"El escritor Jeff VanderMeer anuncia la publicación en inglés de su nueva novela, ABDICATION, desenlace de la serie SOUTHERN REACH, el principio del fin en el Área X – Distópolis": {
+"de": "Der Schriftsteller Jeff VanderMeer kündigt die englische Veröffentlichung seines neuen Romans ABDICATION an, des Abschlusses der SOUTHERN-REACH-Serie, der Anfang vom Ende in Area X – Distópolis",
+"en": "Writer Jeff VanderMeer announces the English-language publication of his new novel, ABDICATION, the conclusion of the SOUTHERN REACH series, the beginning of the end in Area X – Distópolis",
+"it": "Lo scrittore Jeff VanderMeer annuncia la pubblicazione in inglese del suo nuovo romanzo, ABDICATION, epilogo della serie SOUTHERN REACH, l’inizio della fine nell’Area X – Distópolis",
+"fr": "L’écrivain Jeff VanderMeer annonce la publication en anglais de son nouveau roman, ABDICATION, dénouement de la série SOUTHERN REACH, le début de la fin dans la Zone X – Distópolis",
+"es": "El escritor Jeff VanderMeer anuncia la publicación en inglés de su nueva novela, ABDICATION, desenlace de la serie SOUTHERN REACH, el principio del fin en el Área X – Distópolis",
+"da": "Forfatteren Jeff VanderMeer offentliggør udgivelsen på engelsk af sin nye roman, ABDICATION, afslutningen på serien SOUTHERN REACH, begyndelsen på enden i Område X – Distópolis",
+"sv": "Författaren Jeff VanderMeer tillkännager utgivningen på engelska av sin nya roman, ABDICATION, avslutningen på serien SOUTHERN REACH, början på slutet i Area X – Distópolis",
+"no": "Forfatteren Jeff VanderMeer kunngjør utgivelsen på engelsk av sin nye roman, ABDICATION, avslutningen på serien SOUTHERN REACH, begynnelsen på slutten i Område X – Distópolis"
+},
+"Gabriel García Márquez: sus tres grandes aniversarios que se celebrarán en 2027": {
+"de": "Gabriel García Márquez: seine drei großen Jubiläen, die 2027 gefeiert werden",
+"en": "Gabriel García Márquez: his three major anniversaries to be celebrated in 2027",
+"it": "Gabriel García Márquez: i suoi tre grandi anniversari che si celebreranno nel 2027",
+"fr": "Gabriel García Márquez : ses trois grands anniversaires qui seront célébrés en 2027",
+"es": "Gabriel García Márquez: sus tres grandes aniversarios que se celebrarán en 2027",
+"da": "Gabriel García Márquez: hans tre store jubilæer, der fejres i 2027",
+"sv": "Gabriel García Márquez: hans tre stora jubileer som firas 2027",
+"no": "Gabriel García Márquez: hans tre store jubileer som feires i 2027"
+},
+"CONSULENDI… OTORGAN EL PREMIO NACIONAL DE ARTES Y LITERATURA 2026 AL COLECTIVO DE HONGUERAS PJIEKAKJOO": {
+"de": "CONSULENDI… DER NATIONALE PREIS FÜR KUNST UND LITERATUR 2026 GEHT AN DAS PILZSAMMLERINNEN-KOLLEKTIV PJIEKAKJOO",
+"en": "CONSULENDI… THE 2026 NATIONAL PRIZE FOR ARTS AND LITERATURE IS AWARDED TO THE PJIEKAKJOO MUSHROOM GATHERERS' COLLECTIVE",
+"it": "CONSULENDI… CONFERITO IL PREMIO NAZIONALE DI ARTI E LETTERATURA 2026 AL COLLETTIVO DI RACCOGLITRICI DI FUNGHI PJIEKAKJOO",
+"fr": "CONSULENDI… LE PRIX NATIONAL DES ARTS ET DE LA LITTÉRATURE 2026 EST DÉCERNÉ AU COLLECTIF DE CUEILLEUSES DE CHAMPIGNONS PJIEKAKJOO",
+"es": "CONSULENDI… OTORGAN EL PREMIO NACIONAL DE ARTES Y LITERATURA 2026 AL COLECTIVO DE HONGUERAS PJIEKAKJOO",
+"da": "CONSULENDI… NATIONALPRISEN FOR KUNST OG LITTERATUR 2026 TILDELES SVAMPESAMLERKOLLEKTIVET PJIEKAKJOO",
+"sv": "CONSULENDI… NATIONELLA PRISET FÖR KONST OCH LITTERATUR 2026 TILLDELAS SVAMPPLOCKARKOLLEKTIVET PJIEKAKJOO",
+"no": "CONSULENDI… NASJONALPRISEN FOR KUNST OG LITTERATUR 2026 TILDELES SOPPSANKERKOLLEKTIVET PJIEKAKJOO"
+},
+"Álvaro Marcos Arvelo (61 años, escritor): \"La literatura es la que nos mueve el piso que pisamos\"": {
+"de": "Álvaro Marcos Arvelo (61 Jahre, Schriftsteller): „Die Literatur ist es, die uns den Boden unter den Füßen bewegt“",
+"en": "Álvaro Marcos Arvelo (61, writer): \"It is literature that shakes the ground we walk on\"",
+"it": "Álvaro Marcos Arvelo (61 anni, scrittore): «È la letteratura a muovere il pavimento che calpestiamo»",
+"fr": "Álvaro Marcos Arvelo (61 ans, écrivain) : « C'est la littérature qui fait bouger le sol que nous foulons »",
+"es": "Álvaro Marcos Arvelo (61 años, escritor): \"La literatura es la que nos mueve el piso que pisamos\"",
+"da": "Álvaro Marcos Arvelo (61 år, forfatter): \"Det er litteraturen, der rykker ved det gulv, vi træder på\"",
+"sv": "Álvaro Marcos Arvelo (61 år, författare): \"Det är litteraturen som rubbar marken vi går på\"",
+"no": "Álvaro Marcos Arvelo (61 år, forfatter): «Det er litteraturen som rykker ved gulvet vi går på»"
+},
+"A diez días de anunciarse los ganadores del Premio del Presidente de la República de Literatura y Lengua Amazigh en su séptima edición": {
+"de": "Zehn Tage vor der Bekanntgabe der Gewinner des Preises des Präsidenten der Republik für Amazigh-Literatur und -Sprache in seiner siebten Auflage",
+"en": "Ten days before the winners of the President of the Republic's Prize for Amazigh Literature and Language are announced in its seventh edition",
+"it": "A dieci giorni dall'annuncio dei vincitori del Premio del Presidente della Repubblica per la Letteratura e la Lingua Amazigh, giunto alla settima edizione",
+"fr": "À dix jours de l'annonce des lauréats du Prix du Président de la République de littérature et de langue amazighes, dans sa septième édition",
+"es": "A diez días de anunciarse los ganadores del Premio del Presidente de la República de Literatura y Lengua Amazigh en su séptima edición",
+"da": "Ti dage før vinderne af præsidentens pris for amazighlitteratur og -sprog offentliggøres i dens syvende udgave",
+"sv": "Tio dagar kvar tills vinnarna av republikens presidents pris för amazighlitteratur och amazighspråk presenteras i den sjunde upplagan",
+"no": "Ti dager før vinnerne av republikkens presidents pris for amazigh-litteratur og -språk kunngjøres i den sjuende utgaven"
+},
+"Luto en la literatura: murió una famosa poeta a los 94 años": {
+"de": "Trauer in der Literaturwelt: Berühmte Dichterin stirbt mit 94 Jahren",
+"en": "Mourning in the literary world: famous poet dies at 94",
+"it": "Lutto nella letteratura: è morta a 94 anni una famosa poetessa",
+"fr": "Deuil dans le monde littéraire : une célèbre poétesse est morte à 94 ans",
+"es": "Luto en la literatura: murió una famosa poeta a los 94 años",
+"da": "Sorg i litteraturen: berømt digter er død, 94 år gammel",
+"sv": "Sorg inom litteraturen: berömd poet död, 94 år gammal",
+"no": "Sorg i litteraturen: kjent dikter er død, 94 år gammel"
+},
+"David Trueba lleva las guerras entre generaciones a un plató de televisión en su nueva novela, Guerra fría": {
+"de": "David Trueba verlegt in seinem neuen Roman „Guerra fría“ die Kriege zwischen den Generationen in ein Fernsehstudio",
+"en": "David Trueba takes the wars between generations to a television set in his new novel, Guerra fría",
+"it": "David Trueba porta le guerre tra generazioni su un set televisivo nel suo nuovo romanzo, Guerra fría",
+"fr": "David Trueba transporte les guerres entre générations sur un plateau de télévision dans son nouveau roman, Guerra fría",
+"es": "David Trueba lleva las guerras entre generaciones a un plató de televisión en su nueva novela, Guerra fría",
+"da": "David Trueba henlægger krigene mellem generationerne til et tv-studie i sin nye roman, Guerra fría",
+"sv": "David Trueba förlägger generationskrigen till en tv-studio i sin nya roman, Guerra fría",
+"no": "David Trueba flytter krigene mellom generasjonene til et tv-studio i sin nye roman, Guerra fría"
 },
 "Førde, Sunnfjord | Desse fekk stipend frå fylkeskommunen": {
 "de": "Førde, Sunnfjord | Diese Personen erhielten ein Stipendium vom Landkreis",
@@ -202,6 +392,26 @@
 "sv": "Dong Nais avtryck genom konstnärlig fotografi.",
 "no": "Dong Nais avtrykk gjennom kunstnerisk fotografi."
 },
+"Plutselig tok en ukjent kvinne fra andre siden av jorda kontakt: – Litt av et arbeid han har gjort, denne Steinar": {
+"de": "Plötzlich meldete sich eine unbekannte Frau von der anderen Seite der Erde: „Was für eine Arbeit er da geleistet hat, dieser Steinar“",
+"en": "Suddenly an unknown woman from the other side of the world got in touch: \"He's done quite a piece of work, this Steinar\"",
+"it": "All'improvviso una donna sconosciuta dall'altra parte del mondo si è messa in contatto: «Che lavoro ha fatto, questo Steinar»",
+"fr": "Soudain, une inconnue de l'autre bout du monde a pris contact : « Quel travail il a accompli, ce Steinar »",
+"es": "De repente, una mujer desconocida del otro lado del mundo se puso en contacto: «Vaya trabajo que ha hecho este Steinar»",
+"da": "Plutselig tok en ukjent kvinne fra andre siden av jorda kontakt: – Litt av et arbeid han har gjort, denne Steinar",
+"sv": "Plötsligt tog en okänd kvinna från andra sidan jorden kontakt: – Vilket jobb han har gjort, den här Steinar",
+"no": "Plutselig tok en ukjent kvinne fra andre siden av jorda kontakt: – Litt av et arbeid han har gjort, denne Steinar"
+},
+"Nicolas grubblande blev en handbok för övertänkare": {
+"de": "Nicolas' Grübeln wurde zu einem Handbuch für Überdenker",
+"en": "Nicolas's brooding became a handbook for overthinkers",
+"it": "Le elucubrazioni di Nicolas sono diventate un manuale per chi pensa troppo",
+"fr": "Les ruminations de Nicolas sont devenues un manuel pour les hyperréfléchis",
+"es": "Las cavilaciones de Nicolas se convirtieron en un manual para quienes piensan demasiado",
+"da": "Nicolas' grublerier blev til en håndbog for overtænkere",
+"sv": "Nicolas grubblande blev en handbok för övertänkare",
+"no": "Nicolas' grubling ble en håndbok for overtenkere"
+},
 "Anton Honkonen prisas för podden ”100 döda författare”": {
 "de": "Anton Honkonen wird für den Podcast „100 döda författare“ ausgezeichnet",
 "en": "Anton Honkonen awarded for the podcast “100 döda författare”",
@@ -222,6 +432,16 @@
 "sv": "Förslag: Byt titel på undersköterskor till diplomerade äldrevårdare",
 "no": "Forslag: Endre tittelen helsefagarbeidere til diplomerte eldreomsorgsarbeidere"
 },
+"Suzanne Westergren: namnbytet, Viaplay och livet utanför rutan": {
+"de": "Suzanne Westergren: die Namensänderung, Viaplay und das Leben jenseits des Bildschirms",
+"en": "Suzanne Westergren: the name change, Viaplay and life outside the screen",
+"it": "Suzanne Westergren: il cambio di nome, Viaplay e la vita fuori dallo schermo",
+"fr": "Suzanne Westergren : le changement de nom, Viaplay et la vie en dehors de l'écran",
+"es": "Suzanne Westergren: el cambio de nombre, Viaplay y la vida fuera de la pantalla",
+"da": "Suzanne Westergren: navneskiftet, Viaplay og livet uden for skærmen",
+"sv": "Suzanne Westergren: namnbytet, Viaplay och livet utanför rutan",
+"no": "Suzanne Westergren: navnebyttet, Viaplay og livet utenfor skjermen"
+},
 "”Mina kompisar på juristlinjen vet inte att jag skriver poesi”": {
 "de": "„Meine Kumpels im Jurastudium wissen nicht, dass ich Gedichte schreibe“",
 "en": "\"My friends on the law programme don't know that I write poetry\"",
@@ -241,6 +461,16 @@
 "da": "Det kan betale sig at trække mordet ud i krimiboomet",
 "sv": "Det lönar sig att dra ut på mordet i deckarboomen",
 "no": "Det lønner seg å trekke ut mordet i krimboomen"
+},
+"Kulturåret 2026: Hur hann folk med allt?": {
+"de": "Kulturjahr 2026: Wie haben die Leute das alles geschafft?",
+"en": "The cultural year 2026: How did people find time for everything?",
+"it": "L'anno culturale 2026: come ha fatto la gente a starci dietro?",
+"fr": "L'année culturelle 2026 : comment les gens ont-ils trouvé le temps de tout faire ?",
+"es": "El año cultural 2026: ¿cómo le dio la gente tiempo para todo?",
+"da": "Kulturåret 2026: Hvordan nåede folk det hele?",
+"sv": "Kulturåret 2026: Hur hann folk med allt?",
+"no": "Kulturåret 2026: Hvordan rakk folk alt?"
 },
 "Syskonen Pellings morfar stred i tre krig": {
 "de": "Der Großvater mütterlicherseits der Geschwister Pelling kämpfte in drei Kriegen",
@@ -292,6 +522,16 @@
 "sv": "Prognosen för Florida ger svalare väder söndagen den 2 januari",
 "no": "Værmeldingen for Florida gir kjøligere vær søndag 2. januar"
 },
+"Steve Howey Exits High Potential Ahead of Season Three": {
+"de": "Steve Howey steigt vor der dritten Staffel bei High Potential aus",
+"en": "Steve Howey Exits High Potential Ahead of Season Three",
+"it": "Steve Howey lascia High Potential prima della terza stagione",
+"fr": "Steve Howey quitte High Potential avant la saison 3",
+"es": "Steve Howey abandona High Potential antes de la tercera temporada",
+"da": "Steve Howey forlader High Potential inden sæson tre",
+"sv": "Steve Howey lämnar High Potential inför säsong tre",
+"no": "Steve Howey forlater High Potential før sesong tre"
+},
 "Monica Lewinsky Reclaims Her Story as New Novel Revisits Her Legacy": {
 "de": "Monica Lewinsky erobert ihre Geschichte zurück, während ein neuer Roman ihr Vermächtnis neu beleuchtet",
 "en": "Monica Lewinsky Reclaims Her Story as New Novel Revisits Her Legacy",
@@ -302,6 +542,16 @@
 "sv": "Monica Lewinsky tar tillbaka sin historia när en ny roman återbesöker hennes arv",
 "no": "Monica Lewinsky tar tilbake historien sin mens en ny roman tar et nytt blikk på arven hennes"
 },
+"Acclaimed Irish novelist Colm Toibin wrote his new book, 'The Bridge,' in a month's time": {
+"de": "Der gefeierte irische Schriftsteller Colm Toibin hat sein neues Buch „The Bridge“ innerhalb eines Monats geschrieben",
+"en": "Acclaimed Irish novelist Colm Toibin wrote his new book, 'The Bridge,' in a month's time",
+"it": "L'acclamato romanziere irlandese Colm Toibin ha scritto il suo nuovo libro, «The Bridge», in un mese",
+"fr": "L'écrivain irlandais très apprécié Colm Toibin a écrit son nouveau livre, « The Bridge », en un mois seulement",
+"es": "El aclamado novelista irlandés Colm Toibin escribió su nuevo libro, «The Bridge», en un mes",
+"da": "Den roste irske forfatter Colm Toibin skrev sin nye bog, »The Bridge«, på en måned",
+"sv": "Den hyllade irländska romanförfattaren Colm Toibin skrev sin nya bok, ”The Bridge”, på en månad",
+"no": "Den anerkjente irske romanforfatteren Colm Toibin skrev sin nye bok, «The Bridge», på én måned"
+},
 "Scott sees bicentenary celebrations as welcome first step": {
 "de": "Scott sieht die Feierlichkeiten zum 200-jährigen Jubiläum als willkommenen ersten Schritt",
 "en": "Scott sees bicentenary celebrations as welcome first step",
@@ -311,16 +561,6 @@
 "da": "Scott ser fejringen af 200-året som et velkomment første skridt",
 "sv": "Scott ser tvåhundraårsfirandet som ett välkommet första steg",
 "no": "Scott ser på tohundreårsmarkeringen som et velkomment første skritt"
-},
-"Steve Howey Exits High Potential Ahead of Season Three": {
-"de": "Steve Howey steigt vor der dritten Staffel bei High Potential aus",
-"en": "Steve Howey Exits High Potential Ahead of Season Three",
-"it": "Steve Howey lascia High Potential prima della terza stagione",
-"fr": "Steve Howey quitte High Potential avant la saison 3",
-"es": "Steve Howey abandona High Potential antes de la tercera temporada",
-"da": "Steve Howey forlader High Potential inden sæson tre",
-"sv": "Steve Howey lämnar High Potential inför säsong tre",
-"no": "Steve Howey forlater High Potential før sesong tre"
 },
 "The five best cosy winter books of all time, according to Karen Swan": {
 "de": "Die fünf besten gemütlichen Winterbücher aller Zeiten – laut Karen Swan",
@@ -3151,276 +3391,6 @@
 "da": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den, der har lyst, kan lade sig skrive op.",
 "sv": "En ny roman om en fiskarfamilj i Thiessow, berättad över tre somrar. Den som vill kan förhandsanmäla sig.",
 "no": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den som vil, kan sette seg på forhåndslisten."
-},
-"Zusammengehörigkeitsgefühle": {
-"de": "Zusammengehörigkeitsgefühle",
-"en": "Feelings of togetherness",
-"it": "Sentimenti di appartenenza",
-"fr": "Sentiments d'appartenance",
-"es": "Sentimientos de pertenencia",
-"da": "Fællesskabsfølelser",
-"sv": "Samhörighetskänslor",
-"no": "Samhørighetsfølelser"
-},
-"Jürgen von der Lippe auf Tour 2027/2028: Termine und Städte: Hier sind Live-Auftritte geplant": {
-"de": "Jürgen von der Lippe auf Tour 2027/2028: Termine und Städte: Hier sind Live-Auftritte geplant",
-"en": "Jürgen von der Lippe on tour 2027/2028: dates and cities: here are the planned live performances",
-"it": "Jürgen von der Lippe in tour 2027/2028: date e città: ecco dove sono previsti i concerti e gli spettacoli dal vivo",
-"fr": "Jürgen von der Lippe en tournée 2027/2028 : dates et villes : voici où des spectacles sont prévus",
-"es": "Jürgen von der Lippe de gira 2027/2028: fechas y ciudades: aquí están previstas sus actuaciones en directo",
-"da": "Jürgen von der Lippe på turné 2027/2028: datoer og byer: Her er der planlagt live-optrædener",
-"sv": "Jürgen von der Lippe på turné 2027/2028: datum och städer: Här planeras liveframträdanden",
-"no": "Jürgen von der Lippe på turné 2027/2028: datoer og byer: Her er det planlagt liveopptredener"
-},
-"Wolfgang Borcherts Versuche als Maler und Zeichner": {
-"de": "Wolfgang Borcherts Versuche als Maler und Zeichner",
-"en": "Wolfgang Borchert's attempts as a painter and draughtsman",
-"it": "I tentativi di Wolfgang Borchert come pittore e disegnatore",
-"fr": "Les essais de Wolfgang Borchert comme peintre et dessinateur",
-"es": "Los intentos de Wolfgang Borchert como pintor y dibujante",
-"da": "Wolfgang Borcherts forsøg som maler og tegner",
-"sv": "Wolfgang Borcherts försök som målare och tecknare",
-"no": "Wolfgang Borcherts forsøk som maler og tegner"
-},
-"Addio a Carlo Maria Lomartire, giornalista, scrittore ed ex assessore alla Cultura di Legnano": {
-"de": "Abschied von Carlo Maria Lomartire, Journalist, Schriftsteller und ehemaliger Kulturdezernent von Legnano",
-"en": "Farewell to Carlo Maria Lomartire, journalist, writer and former Culture councillor of Legnano",
-"it": "Addio a Carlo Maria Lomartire, giornalista, scrittore ed ex assessore alla Cultura di Legnano",
-"fr": "Adieu à Carlo Maria Lomartire, journaliste, écrivain et ancien adjoint à la Culture de Legnano",
-"es": "Adiós a Carlo Maria Lomartire, periodista, escritor y exconcejal de Cultura de Legnano",
-"da": "Farvel til Carlo Maria Lomartire, journalist, forfatter og tidligere kulturrådmand i Legnano",
-"sv": "Farväl till Carlo Maria Lomartire, journalist, författare och tidigare kulturkommunalråd i Legnano",
-"no": "Farvel til Carlo Maria Lomartire, journalist, forfatter og tidligere kulturrådmann i Legnano"
-},
-"E’ morto Carlo Maria Lomartire, il giornalista e scrittore aveva 83 anni": {
-"de": "Carlo Maria Lomartire ist tot: Der Journalist und Schriftsteller wurde 83 Jahre alt",
-"en": "Carlo Maria Lomartire has died: the journalist and writer was 83",
-"it": "E’ morto Carlo Maria Lomartire, il giornalista e scrittore aveva 83 anni",
-"fr": "Carlo Maria Lomartire est mort : le journaliste et écrivain avait 83 ans",
-"es": "Ha muerto Carlo Maria Lomartire: el periodista y escritor tenía 83 años",
-"da": "Carlo Maria Lomartire er død: Journalisten og forfatteren blev 83 år",
-"sv": "Carlo Maria Lomartire är död: journalisten och författaren blev 83 år",
-"no": "Carlo Maria Lomartire er død: Journalisten og forfatteren ble 83 år"
-},
-"È morto Carlo Maria Lomartire, il giornalista e scrittore legato a Gavirate attraverso la moglie Luisa Confalonieri": {
-"de": "Carlo Maria Lomartire ist tot: der Journalist und Schriftsteller, über seine Frau Luisa Confalonieri mit Gavirate verbunden",
-"en": "Carlo Maria Lomartire has died: the journalist and writer was linked to Gavirate through his wife Luisa Confalonieri",
-"it": "È morto Carlo Maria Lomartire, il giornalista e scrittore legato a Gavirate attraverso la moglie Luisa Confalonieri",
-"fr": "Carlo Maria Lomartire est mort : le journaliste et écrivain était lié à Gavirate par son épouse Luisa Confalonieri",
-"es": "Ha muerto Carlo Maria Lomartire: el periodista y escritor vinculado a Gavirate a través de su esposa Luisa Confalonieri",
-"da": "Carlo Maria Lomartire er død: journalisten og forfatteren, der var knyttet til Gavirate gennem sin hustru Luisa Confalonieri",
-"sv": "Carlo Maria Lomartire är död: journalisten och författaren som genom sin hustru Luisa Confalonieri hade band till Gavirate",
-"no": "Carlo Maria Lomartire er død: journalisten og forfatteren som var knyttet til Gavirate gjennom sin kone Luisa Confalonieri"
-},
-"Muore a 88 anni Stewart Brand | lo scrittore che ispirò Steve Jobs": {
-"de": "Stewart Brand stirbt mit 88 Jahren | der Schriftsteller, der Steve Jobs inspirierte",
-"en": "Stewart Brand dies aged 88 | the writer who inspired Steve Jobs",
-"it": "Muore a 88 anni Stewart Brand | lo scrittore che ispirò Steve Jobs",
-"fr": "Stewart Brand meurt à 88 ans | l'écrivain qui a inspiré Steve Jobs",
-"es": "Muere a los 88 años Stewart Brand | el escritor que inspiró a Steve Jobs",
-"da": "Stewart Brand dør, 88 år gammel | forfatteren, der inspirerede Steve Jobs",
-"sv": "Stewart Brand dör, 88 år gammal | författaren som inspirerade Steve Jobs",
-"no": "Stewart Brand dør, 88 år gammel | forfatteren som inspirerte Steve Jobs"
-},
-"È morto Stewart Brand a 88 anni: ispirò Steve Jobs": {
-"de": "Stewart Brand ist mit 88 Jahren gestorben: Er inspirierte Steve Jobs",
-"en": "Stewart Brand has died aged 88: he inspired Steve Jobs",
-"it": "È morto Stewart Brand a 88 anni: ispirò Steve Jobs",
-"fr": "Stewart Brand est mort à 88 ans : il avait inspiré Steve Jobs",
-"es": "Ha muerto Stewart Brand a los 88 años: inspiró a Steve Jobs",
-"da": "Stewart Brand er død, 88 år gammel: Han inspirerede Steve Jobs",
-"sv": "Stewart Brand är död, 88 år gammal: han inspirerade Steve Jobs",
-"no": "Stewart Brand er død, 88 år gammel: Han inspirerte Steve Jobs"
-},
-"Gioia Tauro, all’Epifania la letteratura si fa incontro: a Palazzo Baldari la presentazione de “La mercante di via del Brasco” di Rosanna Pontoriero": {
-"de": "Gioia Tauro: Am Dreikönigstag wird die Literatur zur Begegnung – im Palazzo Baldari wird „La mercante di via del Brasco“ von Rosanna Pontoriero vorgestellt",
-"en": "Gioia Tauro: on Epiphany, literature becomes a meeting place – at Palazzo Baldari, the presentation of “La mercante di via del Brasco” by Rosanna Pontoriero",
-"it": "Gioia Tauro, all’Epifania la letteratura si fa incontro: a Palazzo Baldari la presentazione de “La mercante di via del Brasco” di Rosanna Pontoriero",
-"fr": "Gioia Tauro : à l’Épiphanie, la littérature devient rencontre – au Palazzo Baldari, présentation de « La mercante di via del Brasco » de Rosanna Pontoriero",
-"es": "Gioia Tauro: en la Epifanía, la literatura se convierte en encuentro – en el Palazzo Baldari, presentación de «La mercante di via del Brasco» de Rosanna Pontoriero",
-"da": "Gioia Tauro: Til hellig tre konger bliver litteraturen til et møde – på Palazzo Baldari præsenteres “La mercante di via del Brasco” af Rosanna Pontoriero",
-"sv": "Gioia Tauro: På trettondedagen blir litteraturen ett möte – på Palazzo Baldari presenteras “La mercante di via del Brasco” av Rosanna Pontoriero",
-"no": "Gioia Tauro: På helligtrekongersdag blir litteraturen et møte – på Palazzo Baldari presenteres «La mercante di via del Brasco» av Rosanna Pontoriero"
-},
-"È morto Carlo Maria Lomartire, giornalista e scrittore": {
-"de": "Carlo Maria Lomartire, Journalist und Schriftsteller, ist tot",
-"en": "Carlo Maria Lomartire, journalist and writer, has died",
-"it": "È morto Carlo Maria Lomartire, giornalista e scrittore",
-"fr": "Décès de Carlo Maria Lomartire, journaliste et écrivain",
-"es": "Muere Carlo Maria Lomartire, periodista y escritor",
-"da": "Carlo Maria Lomartire, journalist og forfatter, er død",
-"sv": "Carlo Maria Lomartire, journalist och författare, är död",
-"no": "Carlo Maria Lomartire, journalist og forfatter, er død"
-},
-"Morre | Nécrologie. Décès de Jean Tournier, écrivain et professeur de linguistique anglaise": {
-"de": "Morre | Nachruf. Jean Tournier, Schriftsteller und Professor für englische Sprachwissenschaft, ist gestorben",
-"en": "Morre | Obituary. Death of Jean Tournier, writer and professor of English linguistics",
-"it": "Morre | Necrologio. Morto Jean Tournier, scrittore e professore di linguistica inglese",
-"fr": "Morre | Nécrologie. Décès de Jean Tournier, écrivain et professeur de linguistique anglaise",
-"es": "Morre | Necrológica. Fallece Jean Tournier, escritor y profesor de lingüística inglesa",
-"da": "Morre | Nekrolog. Jean Tournier, forfatter og professor i engelsk lingvistik, er død",
-"sv": "Morre | Nekrolog. Jean Tournier, författare och professor i engelsk lingvistik, är död",
-"no": "Morre | Nekrolog. Jean Tournier, forfatter og professor i engelsk lingvistikk, er død"
-},
-"Marceau Miller, l’écrivain qui invente le lecteur dont il a besoin": {
-"de": "Marceau Miller, der Schriftsteller, der sich den Leser erfindet, den er braucht",
-"en": "Marceau Miller, the writer who invents the reader he needs",
-"it": "Marceau Miller, lo scrittore che inventa il lettore di cui ha bisogno",
-"fr": "Marceau Miller, l’écrivain qui invente le lecteur dont il a besoin",
-"es": "Marceau Miller, el escritor que inventa al lector que necesita",
-"da": "Marceau Miller, forfatteren der opfinder den læser, han har brug for",
-"sv": "Marceau Miller, författaren som uppfinner den läsare han behöver",
-"no": "Marceau Miller, forfatteren som finner opp leseren han trenger"
-},
-"Miguel Ángel, el escritor que defiende el 'buen uso' de la IA en la creación literaria: \"Es lógico que dé miedo\"": {
-"de": "Miguel Ángel, der Schriftsteller, der den „guten Umgang“ mit KI im literarischen Schaffen verteidigt: „Es ist logisch, dass sie Angst macht“",
-"en": "Miguel Ángel, the writer who defends the 'good use' of AI in literary creation: \"It makes sense that it's frightening\"",
-"it": "Miguel Ángel, lo scrittore che difende il «buon uso» dell’IA nella creazione letteraria: «È logico che faccia paura»",
-"fr": "Miguel Ángel, l’écrivain qui défend le « bon usage » de l’IA dans la création littéraire : « Il est logique qu’elle fasse peur »",
-"es": "Miguel Ángel, el escritor que defiende el 'buen uso' de la IA en la creación literaria: \"Es lógico que dé miedo\"",
-"da": "Miguel Ángel, forfatteren der forsvarer en “god brug” af AI i litterær skabelse: “Det er logisk, at det er skræmmende”",
-"sv": "Miguel Ángel, författaren som försvarar ett ”bra bruk” av AI i det litterära skapandet: ”Det är logiskt att det väcker rädsla”",
-"no": "Miguel Ángel, forfatteren som forsvarer «god bruk» av KI i litterær skaping: «Det er logisk at det skremmer»"
-},
-"El escritor Jeff VanderMeer anuncia la publicación en inglés de su nueva novela, ABDICATION, desenlace de la serie SOUTHERN REACH, el principio del fin en el Área X – Distópolis": {
-"de": "Der Schriftsteller Jeff VanderMeer kündigt die englische Veröffentlichung seines neuen Romans ABDICATION an, des Abschlusses der SOUTHERN-REACH-Serie, der Anfang vom Ende in Area X – Distópolis",
-"en": "Writer Jeff VanderMeer announces the English-language publication of his new novel, ABDICATION, the conclusion of the SOUTHERN REACH series, the beginning of the end in Area X – Distópolis",
-"it": "Lo scrittore Jeff VanderMeer annuncia la pubblicazione in inglese del suo nuovo romanzo, ABDICATION, epilogo della serie SOUTHERN REACH, l’inizio della fine nell’Area X – Distópolis",
-"fr": "L’écrivain Jeff VanderMeer annonce la publication en anglais de son nouveau roman, ABDICATION, dénouement de la série SOUTHERN REACH, le début de la fin dans la Zone X – Distópolis",
-"es": "El escritor Jeff VanderMeer anuncia la publicación en inglés de su nueva novela, ABDICATION, desenlace de la serie SOUTHERN REACH, el principio del fin en el Área X – Distópolis",
-"da": "Forfatteren Jeff VanderMeer offentliggør udgivelsen på engelsk af sin nye roman, ABDICATION, afslutningen på serien SOUTHERN REACH, begyndelsen på enden i Område X – Distópolis",
-"sv": "Författaren Jeff VanderMeer tillkännager utgivningen på engelska av sin nya roman, ABDICATION, avslutningen på serien SOUTHERN REACH, början på slutet i Area X – Distópolis",
-"no": "Forfatteren Jeff VanderMeer kunngjør utgivelsen på engelsk av sin nye roman, ABDICATION, avslutningen på serien SOUTHERN REACH, begynnelsen på slutten i Område X – Distópolis"
-},
-"Gabriel García Márquez: sus tres grandes aniversarios que se celebrarán en 2027": {
-"de": "Gabriel García Márquez: seine drei großen Jubiläen, die 2027 gefeiert werden",
-"en": "Gabriel García Márquez: his three major anniversaries to be celebrated in 2027",
-"it": "Gabriel García Márquez: i suoi tre grandi anniversari che si celebreranno nel 2027",
-"fr": "Gabriel García Márquez : ses trois grands anniversaires qui seront célébrés en 2027",
-"es": "Gabriel García Márquez: sus tres grandes aniversarios que se celebrarán en 2027",
-"da": "Gabriel García Márquez: hans tre store jubilæer, der fejres i 2027",
-"sv": "Gabriel García Márquez: hans tre stora jubileer som firas 2027",
-"no": "Gabriel García Márquez: hans tre store jubileer som feires i 2027"
-},
-"CONSULENDI… OTORGAN EL PREMIO NACIONAL DE ARTES Y LITERATURA 2026 AL COLECTIVO DE HONGUERAS PJIEKAKJOO": {
-"de": "CONSULENDI… DER NATIONALE PREIS FÜR KUNST UND LITERATUR 2026 GEHT AN DAS PILZSAMMLERINNEN-KOLLEKTIV PJIEKAKJOO",
-"en": "CONSULENDI… THE 2026 NATIONAL PRIZE FOR ARTS AND LITERATURE IS AWARDED TO THE PJIEKAKJOO MUSHROOM GATHERERS' COLLECTIVE",
-"it": "CONSULENDI… CONFERITO IL PREMIO NAZIONALE DI ARTI E LETTERATURA 2026 AL COLLETTIVO DI RACCOGLITRICI DI FUNGHI PJIEKAKJOO",
-"fr": "CONSULENDI… LE PRIX NATIONAL DES ARTS ET DE LA LITTÉRATURE 2026 EST DÉCERNÉ AU COLLECTIF DE CUEILLEUSES DE CHAMPIGNONS PJIEKAKJOO",
-"es": "CONSULENDI… OTORGAN EL PREMIO NACIONAL DE ARTES Y LITERATURA 2026 AL COLECTIVO DE HONGUERAS PJIEKAKJOO",
-"da": "CONSULENDI… NATIONALPRISEN FOR KUNST OG LITTERATUR 2026 TILDELES SVAMPESAMLERKOLLEKTIVET PJIEKAKJOO",
-"sv": "CONSULENDI… NATIONELLA PRISET FÖR KONST OCH LITTERATUR 2026 TILLDELAS SVAMPPLOCKARKOLLEKTIVET PJIEKAKJOO",
-"no": "CONSULENDI… NASJONALPRISEN FOR KUNST OG LITTERATUR 2026 TILDELES SOPPSANKERKOLLEKTIVET PJIEKAKJOO"
-},
-"Álvaro Marcos Arvelo (61 años, escritor): \"La literatura es la que nos mueve el piso que pisamos\"": {
-"de": "Álvaro Marcos Arvelo (61 Jahre, Schriftsteller): „Die Literatur ist es, die uns den Boden unter den Füßen bewegt“",
-"en": "Álvaro Marcos Arvelo (61, writer): \"It is literature that shakes the ground we walk on\"",
-"it": "Álvaro Marcos Arvelo (61 anni, scrittore): «È la letteratura a muovere il pavimento che calpestiamo»",
-"fr": "Álvaro Marcos Arvelo (61 ans, écrivain) : « C'est la littérature qui fait bouger le sol que nous foulons »",
-"es": "Álvaro Marcos Arvelo (61 años, escritor): \"La literatura es la que nos mueve el piso que pisamos\"",
-"da": "Álvaro Marcos Arvelo (61 år, forfatter): \"Det er litteraturen, der rykker ved det gulv, vi træder på\"",
-"sv": "Álvaro Marcos Arvelo (61 år, författare): \"Det är litteraturen som rubbar marken vi går på\"",
-"no": "Álvaro Marcos Arvelo (61 år, forfatter): «Det er litteraturen som rykker ved gulvet vi går på»"
-},
-"A diez días de anunciarse los ganadores del Premio del Presidente de la República de Literatura y Lengua Amazigh en su séptima edición": {
-"de": "Zehn Tage vor der Bekanntgabe der Gewinner des Preises des Präsidenten der Republik für Amazigh-Literatur und -Sprache in seiner siebten Auflage",
-"en": "Ten days before the winners of the President of the Republic's Prize for Amazigh Literature and Language are announced in its seventh edition",
-"it": "A dieci giorni dall'annuncio dei vincitori del Premio del Presidente della Repubblica per la Letteratura e la Lingua Amazigh, giunto alla settima edizione",
-"fr": "À dix jours de l'annonce des lauréats du Prix du Président de la République de littérature et de langue amazighes, dans sa septième édition",
-"es": "A diez días de anunciarse los ganadores del Premio del Presidente de la República de Literatura y Lengua Amazigh en su séptima edición",
-"da": "Ti dage før vinderne af præsidentens pris for amazighlitteratur og -sprog offentliggøres i dens syvende udgave",
-"sv": "Tio dagar kvar tills vinnarna av republikens presidents pris för amazighlitteratur och amazighspråk presenteras i den sjunde upplagan",
-"no": "Ti dager før vinnerne av republikkens presidents pris for amazigh-litteratur og -språk kunngjøres i den sjuende utgaven"
-},
-"Luto en la literatura: murió una famosa poeta a los 94 años": {
-"de": "Trauer in der Literaturwelt: Berühmte Dichterin stirbt mit 94 Jahren",
-"en": "Mourning in the literary world: famous poet dies at 94",
-"it": "Lutto nella letteratura: è morta a 94 anni una famosa poetessa",
-"fr": "Deuil dans le monde littéraire : une célèbre poétesse est morte à 94 ans",
-"es": "Luto en la literatura: murió una famosa poeta a los 94 años",
-"da": "Sorg i litteraturen: berømt digter er død, 94 år gammel",
-"sv": "Sorg inom litteraturen: berömd poet död, 94 år gammal",
-"no": "Sorg i litteraturen: kjent dikter er død, 94 år gammel"
-},
-"David Trueba lleva las guerras entre generaciones a un plató de televisión en su nueva novela, Guerra fría": {
-"de": "David Trueba verlegt in seinem neuen Roman „Guerra fría“ die Kriege zwischen den Generationen in ein Fernsehstudio",
-"en": "David Trueba takes the wars between generations to a television set in his new novel, Guerra fría",
-"it": "David Trueba porta le guerre tra generazioni su un set televisivo nel suo nuovo romanzo, Guerra fría",
-"fr": "David Trueba transporte les guerres entre générations sur un plateau de télévision dans son nouveau roman, Guerra fría",
-"es": "David Trueba lleva las guerras entre generaciones a un plató de televisión en su nueva novela, Guerra fría",
-"da": "David Trueba henlægger krigene mellem generationerne til et tv-studie i sin nye roman, Guerra fría",
-"sv": "David Trueba förlägger generationskrigen till en tv-studio i sin nya roman, Guerra fría",
-"no": "David Trueba flytter krigene mellom generasjonene til et tv-studio i sin nye roman, Guerra fría"
-},
-"Plutselig tok en ukjent kvinne fra andre siden av jorda kontakt: – Litt av et arbeid han har gjort, denne Steinar": {
-"de": "Plötzlich meldete sich eine unbekannte Frau von der anderen Seite der Erde: „Was für eine Arbeit er da geleistet hat, dieser Steinar“",
-"en": "Suddenly an unknown woman from the other side of the world got in touch: \"He's done quite a piece of work, this Steinar\"",
-"it": "All'improvviso una donna sconosciuta dall'altra parte del mondo si è messa in contatto: «Che lavoro ha fatto, questo Steinar»",
-"fr": "Soudain, une inconnue de l'autre bout du monde a pris contact : « Quel travail il a accompli, ce Steinar »",
-"es": "De repente, una mujer desconocida del otro lado del mundo se puso en contacto: «Vaya trabajo que ha hecho este Steinar»",
-"da": "Plutselig tok en ukjent kvinne fra andre siden av jorda kontakt: – Litt av et arbeid han har gjort, denne Steinar",
-"sv": "Plötsligt tog en okänd kvinna från andra sidan jorden kontakt: – Vilket jobb han har gjort, den här Steinar",
-"no": "Plutselig tok en ukjent kvinne fra andre siden av jorda kontakt: – Litt av et arbeid han har gjort, denne Steinar"
-},
-"Nicolas grubblande blev en handbok för övertänkare": {
-"de": "Nicolas' Grübeln wurde zu einem Handbuch für Überdenker",
-"en": "Nicolas's brooding became a handbook for overthinkers",
-"it": "Le elucubrazioni di Nicolas sono diventate un manuale per chi pensa troppo",
-"fr": "Les ruminations de Nicolas sont devenues un manuel pour les hyperréfléchis",
-"es": "Las cavilaciones de Nicolas se convirtieron en un manual para quienes piensan demasiado",
-"da": "Nicolas' grublerier blev til en håndbog for overtænkere",
-"sv": "Nicolas grubblande blev en handbok för övertänkare",
-"no": "Nicolas' grubling ble en håndbok for overtenkere"
-},
-"Suzanne Westergren: namnbytet, Viaplay och livet utanför rutan": {
-"de": "Suzanne Westergren: die Namensänderung, Viaplay und das Leben jenseits des Bildschirms",
-"en": "Suzanne Westergren: the name change, Viaplay and life outside the screen",
-"it": "Suzanne Westergren: il cambio di nome, Viaplay e la vita fuori dallo schermo",
-"fr": "Suzanne Westergren : le changement de nom, Viaplay et la vie en dehors de l'écran",
-"es": "Suzanne Westergren: el cambio de nombre, Viaplay y la vida fuera de la pantalla",
-"da": "Suzanne Westergren: navneskiftet, Viaplay og livet uden for skærmen",
-"sv": "Suzanne Westergren: namnbytet, Viaplay och livet utanför rutan",
-"no": "Suzanne Westergren: navnebyttet, Viaplay og livet utenfor skjermen"
-},
-"Kulturåret 2026: Hur hann folk med allt?": {
-"de": "Kulturjahr 2026: Wie haben die Leute das alles geschafft?",
-"en": "The cultural year 2026: How did people find time for everything?",
-"it": "L'anno culturale 2026: come ha fatto la gente a starci dietro?",
-"fr": "L'année culturelle 2026 : comment les gens ont-ils trouvé le temps de tout faire ?",
-"es": "El año cultural 2026: ¿cómo le dio la gente tiempo para todo?",
-"da": "Kulturåret 2026: Hvordan nåede folk det hele?",
-"sv": "Kulturåret 2026: Hur hann folk med allt?",
-"no": "Kulturåret 2026: Hvordan rakk folk alt?"
-},
-"Acclaimed Irish novelist Colm Toibin wrote his new book, 'The Bridge,' in a month's time": {
-"de": "Der gefeierte irische Schriftsteller Colm Toibin hat sein neues Buch „The Bridge“ innerhalb eines Monats geschrieben",
-"en": "Acclaimed Irish novelist Colm Toibin wrote his new book, 'The Bridge,' in a month's time",
-"it": "L'acclamato romanziere irlandese Colm Toibin ha scritto il suo nuovo libro, «The Bridge», in un mese",
-"fr": "L'écrivain irlandais très apprécié Colm Toibin a écrit son nouveau livre, « The Bridge », en un mois seulement",
-"es": "El aclamado novelista irlandés Colm Toibin escribió su nuevo libro, «The Bridge», en un mes",
-"da": "Den roste irske forfatter Colm Toibin skrev sin nye bog, »The Bridge«, på en måned",
-"sv": "Den hyllade irländska romanförfattaren Colm Toibin skrev sin nya bok, ”The Bridge”, på en månad",
-"no": "Den anerkjente irske romanforfatteren Colm Toibin skrev sin nye bok, «The Bridge», på én måned"
-},
-"Ely bookshop to host bestselling authors and experts in new year events": {
-"de": "Buchhandlung in Ely veranstaltet im neuen Jahr Events mit Bestsellerautoren und Experten",
-"en": "Ely bookshop to host bestselling authors and experts in new year events",
-"it": "La libreria di Ely ospiterà autori bestseller ed esperti negli eventi del nuovo anno",
-"fr": "La librairie d'Ely accueillera des auteurs à succès et des experts lors d'événements organisés pour la nouvelle année",
-"es": "La librería de Ely acogerá a autores superventas y expertos en sus eventos del nuevo año",
-"da": "Boghandel i Ely lægger hus til bestsellerforfattere og eksperter ved arrangementer i det nye år",
-"sv": "Bokhandel i Ely välkomnar bästsäljande författare och experter till evenemang under det nya året",
-"no": "Bokhandel i Ely skal være vertskap for bestselgende forfattere og eksperter under arrangementer i det nye året"
-},
-"Eight women of colour redrawing the literary map": {
-"de": "Acht Women of Color zeichnen die literarische Landkarte neu",
-"en": "Eight women of colour redrawing the literary map",
-"it": "Otto donne di colore che ridisegnano la mappa letteraria",
-"fr": "Huit femmes de couleur qui redessinent la carte littéraire",
-"es": "Ocho mujeres de color que redibujan el mapa literario",
-"da": "Otte farvede kvinder, der gentegner det litterære landkort",
-"sv": "Åtta färgade kvinnor som ritar om den litterära kartan",
-"no": "Åtte kvinner med minoritetsbakgrunn som tegner om det litterære kartet"
 }
 }
 }
