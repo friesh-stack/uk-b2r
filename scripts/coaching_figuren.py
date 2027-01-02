@@ -66,7 +66,7 @@ def seite():
     return kopf("Romanfiguren entwerfen: Charakterbogen und Interview | Claudia-Maria Schneider · Literarisches Trio","Schreibcoach Claudia-Maria Schneider zeigt, wie Romanfiguren lebendig werden: mit Charakterbogen, Figuren-Interview und einer Übung für Protagonistin und Antagonist. Mit PDF zum Ausfüllen.",URL)+f'''<style>{CSS}</style></head><body>
 {KOPFZEILE}
 <main class="wrap"><p class="kick">Schreibcoaching · Methode 2</p><h1>Figuren für einen Roman entwerfen</h1><p class="por">Wie geht das? Von Claudia-Maria Schneider, Autorin und Schreibcoach.</p>
-<div class="acts"><button type="button" class="btn gold" id="voz" hidden>🔊 Anhören</button><a class="btn gold" href="romanfiguren.pdf" download>📄 PDF zum Ausdrucken</a><a class="btn" href="#bogen">Charakterbogen</a><a class="btn" href="#interview">Interview</a><a class="btn" id="mp3" href="romanfiguren.mp3" download hidden>⬇ Hördatei (MP3)</a></div>
+<div class="acts"><button type="button" class="btn gold" id="voz" hidden>🔊 Anhören</button><a class="btn gold" href="romanfiguren.pdf" download>📄 PDF zum Ausdrucken</a><a class="btn" href="creating-characters.pdf" lang="en" download>📄 PDF in English</a><a class="btn" href="#bogen">Charakterbogen</a><a class="btn" href="#interview">Interview</a><a class="btn" id="mp3" href="romanfiguren.mp3" download hidden>⬇ Hördatei (MP3)</a></div>
 <p class="klein"><span id="vozN" hidden>Gelesen von einer KI-Stimme, nicht von Claudia-Maria Schneider selbst. Tippen Sie einen Absatz an, um ab dort zu hören. </span>© Claudia-Maria Schneider</p>
 {foto("f_start").replace(" loading=lazy","")}
 <article id="texto">
