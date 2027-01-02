@@ -1073,8 +1073,8 @@
 "tb_n": "Tagebuch",
 "fo_w_4": "Mit einem Knopf online stellen und jederzeit weiter bearbeiten",
 "wb_meine": "Meine Web-Bücher",
-"lk_h": "Literaturkreis mit Coaching",
-"lk_p": "Eine geschlossene Gruppe mit bis zu 20 Personen, die sich gegenseitig weiterbringt: neun Coaching-Modelle mit Anleitung und Uhr, Wochenprogramme und Schreibziele. Dazu Treffen planen, Bücher besprechen und eigene Texte vorstellen.",
+"lk_h": "Literaturkreis",
+"lk_p": "Eine geschlossene Gruppe mit bis zu 20 Personen, die sich selbst leitet. Treffen planen, Bücher besprechen, eigene Texte vorstellen. Acht fertige Abläufe mit Uhr und Wochenprogramme helfen dabei.",
 "lk_btn": "Kreis gründen oder finden",
 "n_kreis": "Literaturkreise",
 "lk_frei": "Kostenlos, und das bleibt so",
@@ -1084,7 +1084,10 @@
 "rz_btn": "Rezept erstellen",
 "sp_h": "Schreibmethode 1: Speedplotten",
 "sp_p": "In 7 Schritten zur eigenen Geschichte. Von Claudia-Maria Schneider, kostenlos zum Lesen, Anhören und als PDF mit Vorlage.",
-"sp_b": "Lesen und anhören"
+"sp_b": "Lesen und anhören",
+"lk2_h": "Literaturkreis mit Coaching",
+"lk2_p": "Mit Anleitung zur eigenen Geschichte: eine Methode anhören, im PDF nachlesen und gemeinsam ausprobieren. Sofort anklicken, ohne Anmeldung.",
+"lk2_btn": "Anhören und ausprobieren"
 },
 "en": {
 "n_heute": "Today",
@@ -2163,8 +2166,8 @@
 "tb_n": "Diary",
 "fo_w_4": "Put it online with one button and keep editing at any time",
 "wb_meine": "My web books",
-"lk_h": "Literary circle with coaching",
-"lk_p": "A closed group of up to 20 people who help each other move forward: nine guided coaching models with a timer, weekly programmes and writing goals. Plus planning meetings, discussing books and presenting your own texts.",
+"lk_h": "Literary circle",
+"lk_p": "A closed group of up to 20 people that runs itself. Plan meetings, discuss books, present your own texts. Eight ready-made session guides with a timer and weekly programmes help you along.",
 "lk_btn": "Start or find a circle",
 "n_kreis": "Literary circles",
 "lk_frei": "Free of charge, and it stays that way",
@@ -2174,7 +2177,10 @@
 "rz_btn": "Create a recipe",
 "sp_h": "Writing method 1: speed plotting",
 "sp_p": "Your own story in 7 steps. By Claudia-Maria Schneider, free to read, listen to and download as a PDF with template (in German).",
-"sp_b": "Read and listen"
+"sp_b": "Read and listen",
+"lk2_h": "Literary circle with coaching",
+"lk2_p": "Guided steps to your own story: listen to a method, read it in the PDF and try it out together. Just click, no sign-up (audio and PDF in German).",
+"lk2_btn": "Listen and try it out"
 },
 "it": {
 "n_heute": "Oggi",
@@ -3253,8 +3259,8 @@
 "tb_n": "Diario",
 "fo_w_4": "Mettilo online con un pulsante e modificalo quando vuoi",
 "wb_meine": "I miei web book",
-"lk_h": "Circolo letterario con coaching",
-"lk_p": "Un gruppo chiuso fino a 20 persone che si aiutano a crescere: nove modelli di coaching guidati con timer, programmi settimanali e obiettivi di scrittura. E poi incontri, libri e testi propri da presentare.",
+"lk_h": "Circolo letterario",
+"lk_p": "Un gruppo chiuso fino a 20 persone che si gestisce da sé. Organizzare incontri, parlare di libri, presentare i propri testi. Otto percorsi pronti con timer e programmi settimanali vi aiutano.",
 "lk_btn": "Crea o trova un circolo",
 "n_kreis": "Circoli letterari",
 "lk_frei": "Gratuito, e resterà così",
@@ -3264,7 +3270,10 @@
 "rz_btn": "Crea una ricetta",
 "sp_h": "Metodo di scrittura 1: speed plotting",
 "sp_p": "La tua storia in 7 passi. Di Claudia-Maria Schneider, gratis da leggere, ascoltare e scaricare in PDF con modello (in tedesco).",
-"sp_b": "Leggi e ascolta"
+"sp_b": "Leggi e ascolta",
+"lk2_h": "Circolo letterario con coaching",
+"lk2_p": "Una guida verso la propria storia: ascoltare un metodo, rileggerlo nel PDF e provarlo insieme. Basta un clic, senza registrazione (audio e PDF in tedesco).",
+"lk2_btn": "Ascolta e prova"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -4343,8 +4352,8 @@
 "tb_n": "Journal",
 "fo_w_4": "Mettez-le en ligne d’un clic et modifiez-le à tout moment",
 "wb_meine": "Mes livres web",
-"lk_h": "Cercle littéraire avec coaching",
-"lk_p": "Un groupe fermé de 20 personnes maximum où l’on progresse ensemble : neuf modèles de coaching guidés avec minuteur, programmes hebdomadaires et objectifs d’écriture. Et aussi des rencontres, des livres et vos propres textes.",
+"lk_h": "Cercle littéraire",
+"lk_p": "Un groupe fermé de 20 personnes maximum qui s’anime lui-même. Organiser des rencontres, parler de livres, présenter ses textes. Huit déroulés prêts à l’emploi avec minuteur et des programmes hebdomadaires vous aident.",
 "lk_btn": "Créer ou trouver un cercle",
 "n_kreis": "Cercles littéraires",
 "lk_frei": "Gratuit, et cela le restera",
@@ -4354,7 +4363,10 @@
 "rz_btn": "Créer une recette",
 "sp_h": "Méthode d’écriture 1 : le speed plotting",
 "sp_p": "Votre histoire en 7 étapes. Par Claudia-Maria Schneider, gratuit : à lire, à écouter et en PDF avec modèle (en allemand).",
-"sp_b": "Lire et écouter"
+"sp_b": "Lire et écouter",
+"lk2_h": "Cercle littéraire avec coaching",
+"lk2_p": "Un guide vers votre propre histoire : écouter une méthode, la relire en PDF et l’essayer ensemble. Un clic suffit, sans inscription (audio et PDF en allemand).",
+"lk2_btn": "Écouter et essayer"
 },
 "es": {
 "n_heute": "Hoy",
@@ -5433,8 +5445,8 @@
 "tb_n": "Diario",
 "fo_w_4": "Publícalo con un botón y sigue editándolo cuando quieras",
 "wb_meine": "Mis libros web",
-"lk_h": "Círculo literario con coaching",
-"lk_p": "Un grupo cerrado de hasta 20 personas que se ayudan a avanzar: nueve modelos de coaching guiados con temporizador, programas semanales y objetivos de escritura. Además, encuentros, libros y textos propios.",
+"lk_h": "Círculo literario",
+"lk_p": "Un grupo cerrado de hasta 20 personas que se organiza solo. Planificar encuentros, comentar libros, presentar textos propios. Ocho guías listas con temporizador y programas semanales le ayudan.",
 "lk_btn": "Crear o encontrar un círculo",
 "n_kreis": "Círculos literarios",
 "lk_frei": "Gratis, y seguirá siéndolo",
@@ -5444,7 +5456,10 @@
 "rz_btn": "Crear una receta",
 "sp_h": "Método de escritura 1: speed plotting",
 "sp_p": "Tu propia historia en 7 pasos. De Claudia-Maria Schneider, gratis para leer, escuchar y descargar en PDF con plantilla (en alemán).",
-"sp_b": "Leer y escuchar"
+"sp_b": "Leer y escuchar",
+"lk2_h": "Círculo literario con coaching",
+"lk2_p": "Una guía hacia su propia historia: escuchar un método, leerlo en el PDF y probarlo juntos. Basta un clic, sin registro (audio y PDF en alemán).",
+"lk2_btn": "Escuchar y probar"
 },
 "da": {
 "n_heute": "I dag",
@@ -6523,8 +6538,8 @@
 "tb_n": "Dagbog",
 "fo_w_4": "Læg den online med én knap, og rediger når som helst",
 "wb_meine": "Mine webbøger",
-"lk_h": "Litteraturkreds med coaching",
-"lk_p": "En lukket gruppe med op til 20 personer, der hjælper hinanden videre: ni guidede coachingmodeller med ur, ugeprogrammer og skrivemål. Dertil møder, bogsnak og egne tekster.",
+"lk_h": "Litteraturkreds",
+"lk_p": "En lukket gruppe med op til 20 personer, der leder sig selv. Planlæg møder, tal om bøger, vis egne tekster. Otte færdige forløb med ur og ugeprogrammer hjælper jer på vej.",
 "lk_btn": "Start eller find en kreds",
 "n_kreis": "Litteraturkredse",
 "lk_frei": "Gratis, og det bliver det ved med at være",
@@ -6534,7 +6549,10 @@
 "rz_btn": "Lav en opskrift",
 "sp_h": "Skrivemetode 1: speedplotting",
 "sp_p": "Din egen historie i 7 trin. Af Claudia-Maria Schneider, gratis at læse, lytte til og hente som PDF med skabelon (på tysk).",
-"sp_b": "Læs og lyt"
+"sp_b": "Læs og lyt",
+"lk2_h": "Litteraturkreds med coaching",
+"lk2_p": "Med vejledning til din egen historie: lyt til en metode, læs den i PDF’en og prøv den sammen. Bare klik, uden tilmelding (lyd og PDF på tysk).",
+"lk2_btn": "Lyt og prøv"
 },
 "sv": {
 "n_heute": "I dag",
@@ -7613,8 +7631,8 @@
 "tb_n": "Dagbok",
 "fo_w_4": "Lägg ut den med en knapp och fortsätt redigera när du vill",
 "wb_meine": "Mina webböcker",
-"lk_h": "Litteraturcirkel med coaching",
-"lk_p": "En sluten grupp med upp till 20 personer som hjälper varandra framåt: nio guidade coachningsmodeller med tidtagning, veckoprogram och skrivmål. Dessutom träffar, boksamtal och egna texter.",
+"lk_h": "Litteraturcirkel",
+"lk_p": "En sluten grupp med upp till 20 personer som leder sig själv. Planera träffar, prata om böcker, visa egna texter. Åtta färdiga upplägg med tidtagning och veckoprogram hjälper er.",
 "lk_btn": "Starta eller hitta en cirkel",
 "n_kreis": "Litteraturcirklar",
 "lk_frei": "Gratis, och det förblir så",
@@ -7624,7 +7642,10 @@
 "rz_btn": "Skapa ett recept",
 "sp_h": "Skrivmetod 1: speedplotting",
 "sp_p": "Din egen berättelse i 7 steg. Av Claudia-Maria Schneider, gratis att läsa, lyssna på och ladda ner som PDF med mall (på tyska).",
-"sp_b": "Läs och lyssna"
+"sp_b": "Läs och lyssna",
+"lk2_h": "Litteraturcirkel med coaching",
+"lk2_p": "Med vägledning till din egen berättelse: lyssna på en metod, läs den i PDF:en och prova tillsammans. Bara klicka, utan registrering (ljud och PDF på tyska).",
+"lk2_btn": "Lyssna och prova"
 },
 "no": {
 "n_heute": "I dag",
@@ -8703,8 +8724,8 @@
 "tb_n": "Dagbok",
 "fo_w_4": "Legg den ut med én knapp og rediger når du vil",
 "wb_meine": "Mine nettbøker",
-"lk_h": "Litteraturkrets med coaching",
-"lk_p": "En lukket gruppe med opptil 20 personer som hjelper hverandre videre: ni veiledede coachingmodeller med klokke, ukeprogrammer og skrivemål. I tillegg treff, boksamtaler og egne tekster.",
+"lk_h": "Litteraturkrets",
+"lk_p": "En lukket gruppe med opptil 20 personer som leder seg selv. Planlegg treff, snakk om bøker, vis egne tekster. Åtte ferdige opplegg med klokke og ukeprogrammer hjelper dere.",
 "lk_btn": "Start eller finn en krets",
 "n_kreis": "Litteraturkretser",
 "lk_frei": "Gratis, og slik forblir det",
@@ -8714,6 +8735,9 @@
 "rz_btn": "Lag en oppskrift",
 "sp_h": "Skrivemetode 1: speedplotting",
 "sp_p": "Din egen historie i 7 trinn. Av Claudia-Maria Schneider, gratis å lese, høre på og laste ned som PDF med mal (på tysk).",
-"sp_b": "Les og lytt"
+"sp_b": "Les og lytt",
+"lk2_h": "Litteraturkrets med coaching",
+"lk2_p": "Med veiledning til din egen historie: lytt til en metode, les den i PDF-en og prøv den sammen. Bare klikk, uten registrering (lyd og PDF på tysk).",
+"lk2_btn": "Lytt og prøv"
 }
 }
