@@ -85,7 +85,7 @@ article p{{margin:10px 0}}.bsp{{background:var(--paper);border-left:4px solid va
 footer{{margin-top:40px;padding:20px max(5vw,16px) 90px;border-top:1px solid var(--line);font:13px Inter,sans-serif;color:var(--muted)}}footer a{{color:inherit}}
 @media print{{.top,.acts,article,footer,#vozB,.klein,.kick,.nd{{display:none!important}}.vor{{background:none;padding:0}}}}
 </style></head><body>
-<div class="top"><a href="/">Literarisches Trio · books to read</a><a href="/#coaching">🎯 Coaching</a></div>
+<div class="top"><a href="/">Literarisches Trio · books to read</a><a href="/coaching/">🎯 Coaching-Portal</a></div>
 <main class="wrap"><p class="kick">Schreibcoaching · Methode 1</p><h1>Speedplotten</h1><p class="por">In 7 Schritten zur eigenen Geschichte. Von Claudia-Maria Schneider, Autorin und Schreibcoach.</p>
 <div class="acts"><button type="button" class="btn gold" id="voz" hidden>🔊 Anhören</button><a class="btn" href="speedplotten.pdf" download>📄 PDF mit Vorlage</a><a class="btn" id="mp3" href="speedplotten.mp3" download hidden>⬇ Hördatei (MP3)</a></div>
 <p class="klein"><span id="vozN" hidden>Gelesen von einer KI-Stimme, nicht von Claudia-Maria Schneider selbst. Tippen Sie einen Absatz an, um ab dort zu hören. </span>© Claudia-Maria Schneider</p>
@@ -94,7 +94,7 @@ footer{{margin-top:40px;padding:20px max(5vw,16px) 90px;border-top:1px solid var
 {artikel()}
 </article>
 <section class="vor" id="vorlage"><div class="nd">{foto("vorlage")}</div><h2>Dein eigener Speedplot</h2><p class="klein nd" style="margin:0">Deine Notizen bleiben auf diesem Gerät.</p>{f}<div class="acts"><button class="btn gold" type="button" id="druck">🖨 Drucken / als PDF</button><button class="btn" type="button" id="kop">Text kopieren</button></div><p class="klein" id="vm" role="status"></p></section>
-<div class="acts"><a class="btn dark" href="/literaturkreis.html">👥 Im Literaturkreis ausprobieren</a><a class="btn" href="/#coaching">Persönliches Coaching</a></div></main>
+<div class="acts"><a class="btn dark" href="/literaturkreis.html#mit">👥 Im Literaturkreis ausprobieren</a><a class="btn" href="/coaching/romanfiguren/">✍️ Methode 2: Romanfiguren entwerfen</a></div></main>
 <footer>Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#datenschutz">Datenschutz</a></footer>
 <button type="button" class="btn dark" id="vozB" hidden>❚❚ Pause</button>
 <script>

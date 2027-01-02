@@ -64,6 +64,30 @@
 <changefreq>monthly</changefreq><priority>0.7</priority>
 </url>
 <url>
+<loc>https://uk-b2r.com/coaching/romanfiguren/</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/coaching/romanfiguren/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/coaching/romanfiguren/"/>
+<xhtml:link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/coaching/romanfiguren/"/>
+<xhtml:link rel="alternate" hreflang="de-CH" href="https://ch-b2r.ch/coaching/romanfiguren/"/>
+<xhtml:link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/coaching/romanfiguren/"/>
+<xhtml:link rel="alternate" hreflang="sv-SE" href="https://se-b2r.com/coaching/romanfiguren/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/coaching/romanfiguren/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://us-b2r.com/coaching/romanfiguren/"/>
+<changefreq>monthly</changefreq><priority>0.7</priority>
+</url>
+<url>
+<loc>https://uk-b2r.com/coaching/</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/coaching/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/coaching/"/>
+<xhtml:link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/coaching/"/>
+<xhtml:link rel="alternate" hreflang="de-CH" href="https://ch-b2r.ch/coaching/"/>
+<xhtml:link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/coaching/"/>
+<xhtml:link rel="alternate" hreflang="sv-SE" href="https://se-b2r.com/coaching/"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/coaching/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://us-b2r.com/coaching/"/>
+<changefreq>monthly</changefreq><priority>0.7</priority>
+</url>
+<url>
 <loc>https://uk-b2r.com/rezepte.html</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/rezepte.html"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/rezepte.html"/>

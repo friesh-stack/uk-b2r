@@ -1087,7 +1087,10 @@
 "sp_b": "Lesen und anhören",
 "lk2_h": "Literaturkreis mit Coaching",
 "lk2_p": "Mit Anleitung zur eigenen Geschichte: eine Methode anhören, im PDF nachlesen und gemeinsam ausprobieren. Sofort anklicken, ohne Anmeldung.",
-"lk2_btn": "Anhören und ausprobieren"
+"lk2_btn": "Anhören und ausprobieren",
+"rf_h": "Schreibmethode 2: Romanfiguren entwerfen",
+"rf_p": "Mit Charakterbogen und Interview werden deine Figuren lebendig. Von Claudia-Maria Schneider, kostenlos zum Lesen, Ausfüllen und als PDF.",
+"rf_b": "Lesen und ausfüllen"
 },
 "en": {
 "n_heute": "Today",
@@ -2180,7 +2183,10 @@
 "sp_b": "Read and listen",
 "lk2_h": "Literary circle with coaching",
 "lk2_p": "Guided steps to your own story: listen to a method, read it in the PDF and try it out together. Just click, no sign-up (audio and PDF in German).",
-"lk2_btn": "Listen and try it out"
+"lk2_btn": "Listen and try it out",
+"rf_h": "Writing method 2: creating characters",
+"rf_p": "Bring your characters to life with a character sheet and an interview. By Claudia-Maria Schneider, free to read, fill in online or download as a PDF (in German).",
+"rf_b": "Read and fill in"
 },
 "it": {
 "n_heute": "Oggi",
@@ -3273,7 +3279,10 @@
 "sp_b": "Leggi e ascolta",
 "lk2_h": "Circolo letterario con coaching",
 "lk2_p": "Una guida verso la propria storia: ascoltare un metodo, rileggerlo nel PDF e provarlo insieme. Basta un clic, senza registrazione (audio e PDF in tedesco).",
-"lk2_btn": "Ascolta e prova"
+"lk2_btn": "Ascolta e prova",
+"rf_h": "Metodo di scrittura 2: creare personaggi",
+"rf_p": "Dai vita ai tuoi personaggi con una scheda e un’intervista. Di Claudia-Maria Schneider, gratis da leggere, compilare online e in PDF (in tedesco).",
+"rf_b": "Leggi e compila"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -4366,7 +4375,10 @@
 "sp_b": "Lire et écouter",
 "lk2_h": "Cercle littéraire avec coaching",
 "lk2_p": "Un guide vers votre propre histoire : écouter une méthode, la relire en PDF et l’essayer ensemble. Un clic suffit, sans inscription (audio et PDF en allemand).",
-"lk2_btn": "Écouter et essayer"
+"lk2_btn": "Écouter et essayer",
+"rf_h": "Méthode d’écriture 2 : créer des personnages",
+"rf_p": "Donnez vie à vos personnages avec une fiche et une interview. Par Claudia-Maria Schneider, gratuit : à lire, à remplir en ligne et en PDF (en allemand).",
+"rf_b": "Lire et remplir"
 },
 "es": {
 "n_heute": "Hoy",
@@ -5459,7 +5471,10 @@
 "sp_b": "Leer y escuchar",
 "lk2_h": "Círculo literario con coaching",
 "lk2_p": "Una guía hacia su propia historia: escuchar un método, leerlo en el PDF y probarlo juntos. Basta un clic, sin registro (audio y PDF en alemán).",
-"lk2_btn": "Escuchar y probar"
+"lk2_btn": "Escuchar y probar",
+"rf_h": "Método de escritura 2: crear personajes",
+"rf_p": "Dé vida a sus personajes con una ficha y una entrevista. De Claudia-Maria Schneider, gratis para leer, rellenar en línea y en PDF (en alemán).",
+"rf_b": "Leer y rellenar"
 },
 "da": {
 "n_heute": "I dag",
@@ -6552,7 +6567,10 @@
 "sp_b": "Læs og lyt",
 "lk2_h": "Litteraturkreds med coaching",
 "lk2_p": "Med vejledning til din egen historie: lyt til en metode, læs den i PDF’en og prøv den sammen. Bare klik, uden tilmelding (lyd og PDF på tysk).",
-"lk2_btn": "Lyt og prøv"
+"lk2_btn": "Lyt og prøv",
+"rf_h": "Skrivemetode 2: skab romanfigurer",
+"rf_p": "Giv dine figurer liv med et karakterskema og et interview. Af Claudia-Maria Schneider, gratis at læse, udfylde online og hente som PDF (på tysk).",
+"rf_b": "Læs og udfyld"
 },
 "sv": {
 "n_heute": "I dag",
@@ -7645,7 +7663,10 @@
 "sp_b": "Läs och lyssna",
 "lk2_h": "Litteraturcirkel med coaching",
 "lk2_p": "Med vägledning till din egen berättelse: lyssna på en metod, läs den i PDF:en och prova tillsammans. Bara klicka, utan registrering (ljud och PDF på tyska).",
-"lk2_btn": "Lyssna och prova"
+"lk2_btn": "Lyssna och prova",
+"rf_h": "Skrivmetod 2: skapa romanfigurer",
+"rf_p": "Ge dina figurer liv med ett karaktärsblad och en intervju. Av Claudia-Maria Schneider, gratis att läsa, fylla i online och som PDF (på tyska).",
+"rf_b": "Läs och fyll i"
 },
 "no": {
 "n_heute": "I dag",
@@ -8738,6 +8759,9 @@
 "sp_b": "Les og lytt",
 "lk2_h": "Litteraturkrets med coaching",
 "lk2_p": "Med veiledning til din egen historie: lytt til en metode, les den i PDF-en og prøv den sammen. Bare klikk, uten registrering (lyd og PDF på tysk).",
-"lk2_btn": "Lytt og prøv"
+"lk2_btn": "Lytt og prøv",
+"rf_h": "Skrivemetode 2: skap romanfigurer",
+"rf_p": "Gi figurene dine liv med et karakterskjema og et intervju. Av Claudia-Maria Schneider, gratis å lese, fylle ut på nett og som PDF (på tysk).",
+"rf_b": "Les og fyll ut"
 }
 }
